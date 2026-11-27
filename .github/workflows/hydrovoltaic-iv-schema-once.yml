@@ -1,0 +1,26 @@
+name: One-shot hydrovoltaic IV schema audit
+on:
+  push:
+    branches: ['research/halifax-coastal-thermal-001-20261127']
+    paths: ['.github/workflows/hydrovoltaic-iv-schema-once.yml']
+permissions:
+  contents: read
+jobs:
+  schema:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@v4
+      - name: Inspect pinned public archive schema (Anwar and Tagliabue, CC BY 4.0)
+        run: |
+          tmp=$(mktemp)
+          trap 'rm -f "$tmp"' EXIT
+          curl --fail --silent --show-error --location --proto '=https' --proto-redir '=https' --max-redirs 3 --max-time 35 --max-filesize 10000000 --output "$tmp" 'https://zenodo.org/records/15389866/files/Data.zip?download=1'
+          python -m research.coastal_thermal.iv_schema "$tmp" > iv-schema.json
+          python -c 'import json; d=json.load(open("iv-schema.json")); print(json.dumps(d,indent=2))'
+      - uses: actions/upload-artifact@v4
+        if: success()
+        with:
+          name: hydrovoltaic-iv-schema-v2
+          path: iv-schema.json
+          retention-days: 7
