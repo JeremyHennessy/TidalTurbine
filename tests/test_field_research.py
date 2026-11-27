@@ -21,7 +21,7 @@ class FieldResearchTests(unittest.TestCase):
   self.assertFalse(self.e['hard_gates']['contact_authorized'])
  def test_studies_have_catalogue_and_limitations(self):
   c={x['id']:x for x in self.catalogue}
-  self.assertEqual(len(c),105)
+  self.assertEqual(len(c),111)
   self.assertIn('UNH-2023-OMAE-BLADE-010',c)
   self.assertEqual(c['UNH-2023-OMAE-BLADE-010']['review_depth'],'sections_reviewed')
   self.assertIn('CLOCK-SKEW-BLADE-2021-009',c)

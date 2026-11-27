@@ -2138,5 +2138,119 @@
     "access_date": "2026-11-27",
     "evidence_class": "PUBLISHED_EVIDENCE",
     "review_depth": "sections_reviewed"
+  },
+  {
+    "id": "CTEG-SYNTHETIC-TREE-2008",
+    "title": "The transpiration of water at negative pressures in a synthetic tree",
+    "url": "https://www.nature.com/articles/nature07226",
+    "publication_date": "2008-09-11",
+    "reviewed_sections": [
+      "Abstract and editorial summary"
+    ],
+    "supported_claims": [
+      "Hydrogel microfluidic synthetic tree demonstrated sustained water transport under liquid tension of at least 1 MPa."
+    ],
+    "limitations": [
+      "Microscale laboratory system; not a marine field generator or proof of indefinite operation; no electrical output demonstrated in reviewed abstract."
+    ],
+    "access_status": "Public abstract and editorial summary reviewed",
+    "access_date": "2026-11-27",
+    "evidence_class": "PUBLISHED_EVIDENCE",
+    "review_depth": "sections_reviewed"
+  },
+  {
+    "id": "CTEG-SYNTHETIC-TREE-2019",
+    "title": "Passive water ascent in a tall, scalable synthetic tree",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6959229/",
+    "publication_date": "2019 (online publication)",
+    "reviewed_sections": [
+      "Indexed Introduction and design description"
+    ],
+    "supported_claims": [
+      "Nanoporous ceramic leaf coupled to parallel large-conductance tubes approximately 3m long; priming and pressure balance described."
+    ],
+    "limitations": [
+      "Water ascent, not measured electrical power; priming requires initial intervention; article open returned browser challenge; no field-scale claims."
+    ],
+    "access_status": "Indexed article passage reviewed; direct open challenged",
+    "access_date": "2026-11-27",
+    "evidence_class": "PUBLISHED_EVIDENCE",
+    "review_depth": "sections_reviewed"
+  },
+  {
+    "id": "CTEG-SYNTHETIC-MANGROVE-2020",
+    "title": "Capillary-driven desalination in a synthetic mangrove",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7034996/",
+    "publication_date": "2020-02-21",
+    "reviewed_sections": [
+      "Abstract, equation 1 and 2 discussion, Fig.5 results and caption"
+    ],
+    "supported_claims": [
+      "Root membrane must overcome feed osmotic pressure; example seawater 25 bar. Hydrogel leaf maintained positive flux for 5 M NaCl with reported 74% rejection and inferred root pressure below -338 bar; at least 48h stable reported at test conditions 30°C/40% RH."
+    ],
+    "limitations": [
+      "Pressure inferred from osmotic pressure and rejection, not qualified sustained converter differential; flux reduced compared with nanoporous leaf; 74% not complete salt rejection; no electrical generation or cold field demonstration."
+    ],
+    "access_status": "Public indexed article sections reviewed; later open challenged",
+    "access_date": "2026-11-27",
+    "evidence_class": "PUBLISHED_EVIDENCE",
+    "review_depth": "sections_reviewed"
+  },
+  {
+    "id": "CTEG-HYGROSCOPIC-STEM-2026",
+    "title": "Enhancing the Stability and the Scalability of Tree-Mimicking Dewatering Devices by Employing Hygroscopic Cellulose",
+    "url": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/adsu.202501377",
+    "publication_date": "2026-01-18",
+    "reviewed_sections": [
+      "Experimental section 2.4/2.5; Results 3.1–3.3 and Fig.5; conclusions"
+    ],
+    "supported_claims": [
+      "Regenerated cellulose stem, pHEMA leaf and salt-rejecting RO root. Reported about 1.5 times silica-stem dewatering rates at matched conditions with 40% RH and 1 m/s crossflow. Leaf flux nearly constant across tested leaf/root area ratios 0.68–3.2 in DI feed; salt experiments under about 25 bar osmotic pressure."
+    ],
+    "limitations": [
+      "Climate chamber with controlled airflow/humidity/temperature; high saline feed reduces flux, proposed compaction mechanism remains unresolved. Data available on request, no outreach. No measured generated electricity or continuous marine validation."
+    ],
+    "access_status": "Public Wiley article HTML sections reviewed",
+    "access_date": "2026-11-27",
+    "evidence_class": "PUBLISHED_EVIDENCE",
+    "review_depth": "sections_reviewed"
+  },
+  {
+    "id": "CTEG-TREE-SOIL-2026",
+    "title": "Underground Water Extraction Using Synthetic Trees",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13523758/",
+    "publication_date": "2026-08-12 online",
+    "reviewed_sections": [
+      "Abstract; results and discussion Fig.2–4; hydraulic model eqs 1–3"
+    ],
+    "supported_claims": [
+      "Reported unheated-leaf transpiration 0.042±0.011 g/min vs 0.25±0.09 at 10W and 0.30±0.03 at 20W heater input. Still had a 10°C cold plate. Calculated leaf pressure losses 14.761,87.817,105.316 kPa."
+    ],
+    "limitations": [
+      "Unheated leaf does not mean apparatus has zero energy input; pressure drops calculated from geometry and assumed permeability; no usable electric converter pressure demonstrated, no seawater field operation."
+    ],
+    "access_status": "Public PMC article HTML sections reviewed",
+    "access_date": "2026-11-27",
+    "evidence_class": "PUBLISHED_EVIDENCE",
+    "review_depth": "sections_reviewed"
+  },
+  {
+    "id": "CTEG-SALT-RETURN-2022",
+    "title": "Three-dimensional open architecture enabling salt-rejection solar evaporators with boosted water production efficiency",
+    "url": "https://www.nature.com/articles/s41467-022-34528-7",
+    "publication_date": "2022",
+    "reviewed_sections": [
+      "Salt rejection capability, diffusion-convection equation"
+    ],
+    "supported_claims": [
+      "Salt return via diffusion and density-driven convection depends on transport cross-sectional area and length; architecture designed to mitigate surface crystallization."
+    ],
+    "limitations": [
+      "Solar distillation apparatus, not electrical output or proof a high-tension generator can sustain compatible return flow; convective return omitted from current simple screen."
+    ],
+    "access_status": "Public indexed results passage reviewed",
+    "access_date": "2026-11-27",
+    "evidence_class": "PUBLISHED_EVIDENCE",
+    "review_depth": "sections_reviewed"
   }
 ]
