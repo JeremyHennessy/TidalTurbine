@@ -1,0 +1,32 @@
+name: One-shot Halifax historical resource screen
+on:
+  push:
+    branches: ['research/halifax-coastal-thermal-001-20261127']
+    paths: ['.github/workflows/halifax-thermal-archive-once.yml']
+permissions:
+  contents: read
+jobs:
+  public-data:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - name: Replay pinned 2014 archive (no redistribution)
+        run: |
+          tmp=$(mktemp)
+          trap 'rm -f "$tmp"' EXIT
+          curl --proto '=https' --fail --silent --show-error --max-time 25 --max-filesize 200000 --output "$tmp" 'https://raw.githubusercontent.com/dankelley/ocedata/31e20939de35503f7cb38ad33826fff1d6925d1d/create_data/buoy/44258.txt'
+          python -m research.coastal_thermal.ndbc_archive "$tmp" > archive2014-summary.json
+          cat archive2014-summary.json
+      - name: Attempt Herring Cove 2018–2025 through official CIOOS endpoint
+        if: always()
+        run: python -m research.coastal_thermal.acquire_herring
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: coastal-resource-summaries
+          path: |
+            archive2014-summary.json
+            herring-summary.json
+          if-no-files-found: warn
+          retention-days: 7

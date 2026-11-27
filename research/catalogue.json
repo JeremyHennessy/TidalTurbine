@@ -1353,5 +1353,157 @@
       "Magnetocaloric refrigeration material evidence, not demonstrated net marine generator output, procurement or corrosion performance"
     ],
     "access_status": "Indexed review passage inspected"
+  },
+  {
+    "id": "CTEG-HYDRATION-2015",
+    "title": "Scaling up nanoscale water-driven energy conversion into evaporation-driven engines and generators",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4490384/",
+    "publication_date": "2015-06-16",
+    "access_date": "2026-11-27",
+    "evidence_class": "PUBLISHED_EVIDENCE",
+    "review_depth": "sections_reviewed",
+    "reviewed_sections": [
+      "Results Fig.3, hygroscopic oscillator and electrical output; methods"
+    ],
+    "supported_claims": [
+      "Average 1.8 µW into 100 kΩ, 60 µW bursts; 9.6 by 7.6 cm covered water area."
+    ],
+    "limitations": [
+      "Controlled warm-water lab conditions, not marine output or whole footprint; mechanical system."
+    ],
+    "access_status": "Public article text sections reviewed"
+  },
+  {
+    "id": "CTEG-EVAP-RESOURCE-2017",
+    "title": "Potential for natural evaporation as a reliable renewable energy resource",
+    "url": "https://www.nature.com/articles/s41467-017-00581-w",
+    "publication_date": "2017-09-26",
+    "access_date": "2026-11-27",
+    "evidence_class": "PUBLISHED_EVIDENCE",
+    "review_depth": "sections_reviewed",
+    "reviewed_sections": [
+      "Results, evaporation power and flux relationship; Methods"
+    ],
+    "supported_claims": [
+      "Model predicts freshwater annual mean maximum 10.49 W/m² in an arid US location."
+    ],
+    "limitations": [
+      "Ideal engine resource model, not demonstrated output; not Halifax, seawater or fixed mass flux."
+    ],
+    "access_status": "Public article sections reviewed"
+  },
+  {
+    "id": "CTEG-TRANSPIRATION-2026",
+    "title": "From plant transpiration to hydrovoltaics: distributed energy harvesting driven by water evaporation",
+    "url": "https://pubs.rsc.org/en/content/articlehtml/2026/nh/d6nh00001k",
+    "publication_date": "2026-04-09",
+    "access_date": "2026-11-27",
+    "evidence_class": "PUBLISHED_EVIDENCE",
+    "review_depth": "sections_reviewed",
+    "reviewed_sections": [
+      "Abstract"
+    ],
+    "supported_claims": [
+      "Review connects plant water transport to engineered porous electrokinetic devices."
+    ],
+    "limitations": [
+      "Review excerpt not a validated generator or patent novelty search."
+    ],
+    "access_status": "Public abstract reviewed"
+  },
+  {
+    "id": "CTEG-WOOD-2026",
+    "title": "High-efficiency evaporation induced electricity generation of wood in seawater",
+    "url": "https://www.sciencedirect.com/science/article/pii/S2211285526002326",
+    "publication_date": "2026-06-15",
+    "access_date": "2026-11-27",
+    "evidence_class": "PUBLISHED_EVIDENCE",
+    "review_depth": "sections_reviewed",
+    "reviewed_sections": [
+      "Highlights"
+    ],
+    "supported_claims": [
+      "15.5 µW/cm² reported; >100 h with freshwater rinsing and 7 h after seawater wetting."
+    ],
+    "limitations": [
+      "Area basis, output conditions and replenishment/reset energy not fully reviewed; sodium interaction, no salt-independent or steady net power claim."
+    ],
+    "access_status": "Public highlights reviewed"
+  },
+  {
+    "id": "CTEG-MWEG-2026",
+    "title": "Rapid Thin-Film Evaporation with Nanoscale Transport Empowers Efficient Water–Energy Harvesting from Seawater",
+    "url": "https://pubs.acs.org/doi/10.1021/acsnano.5c22215",
+    "publication_date": "2026-03-23",
+    "access_date": "2026-11-27",
+    "evidence_class": "PUBLISHED_EVIDENCE",
+    "review_depth": "sections_reviewed",
+    "reviewed_sections": [
+      "Abstract"
+    ],
+    "supported_claims": [
+      "Reported 1.2 W/m² power density and 2.69 kg/m²/h evaporation under one sun."
+    ],
+    "limitations": [
+      "Solar input, author area denominator, no ambient Halifax forecast."
+    ],
+    "access_status": "Public abstract reviewed"
+  },
+  {
+    "id": "CTEG-GALVANIC-2026",
+    "title": "Marangoni-driven salt-rejecting evaporator integrated with hydrovoltaic-galvanic hybrid circuit",
+    "url": "https://www.sciencedirect.com/science/article/pii/S2211285526002740",
+    "publication_date": "2026-06-15",
+    "access_date": "2026-11-27",
+    "evidence_class": "PUBLISHED_EVIDENCE",
+    "review_depth": "sections_reviewed",
+    "reviewed_sections": [
+      "Abstract"
+    ],
+    "supported_claims": [
+      "Hybrid includes aluminum-seawater galvanic cell."
+    ],
+    "limitations": [
+      "Consumable-metal energy cannot be attributed solely to evaporation."
+    ],
+    "access_status": "Public abstract reviewed"
+  },
+  {
+    "id": "CTEG-TOKYO-2019",
+    "title": "Operation of sediment microbial fuel cells in Tokyo Bay, an extremely eutrophicated coastal sea",
+    "url": "https://www.sciencedirect.com/science/article/pii/S2589014X19300246",
+    "publication_date": "2019-06",
+    "access_date": "2026-11-27",
+    "evidence_class": "PUBLISHED_EVIDENCE",
+    "review_depth": "sections_reviewed",
+    "reviewed_sections": [
+      "Highlights and abstract"
+    ],
+    "supported_claims": [
+      "Months of operation; sunny-day max 14 mW/m²."
+    ],
+    "limitations": [
+      "Peak not average; not Halifax, independent local sustainable donor/oxygen supply and environmental effects unknown."
+    ],
+    "access_status": "Public abstract and highlights reviewed"
+  },
+  {
+    "id": "CTEG-HERRING-MIRROR",
+    "title": "CIOOS Atlantic Herring Cove ERDDAP mirror metadata",
+    "url": "https://cioosatlantic.ca/erddap/info/SMA_halifax/index.html",
+    "publication_date": "Dynamic dataset metadata",
+    "access_date": "2026-11-27",
+    "evidence_class": "PUBLISHED_EVIDENCE",
+    "review_depth": "sections_reviewed",
+    "reviewed_sections": [
+      "Dataset identity and COVE institution metadata"
+    ],
+    "supported_claims": [
+      "Official alternative endpoint lists SMA_halifax."
+    ],
+    "limitations": [
+      "No CSV retrieved via web; no annual coverage or provider QC established."
+    ],
+    "access_status": "Public metadata reviewed; CSV request inaccessible"
   }
 ]
