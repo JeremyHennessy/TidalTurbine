@@ -1771,5 +1771,81 @@
       "Archive not downloaded or inspected; licence not exposed in reviewed text, verify before reuse; not a reproduced benchmark."
     ],
     "access_status": "Public landing page reviewed"
+  },
+  {
+    "id": "CTEG-REVERSIBLE-2026",
+    "title": "Faradaic Reversible Electrodes Enable Programmable High-Power Hydrovoltaic Energy Harvesting Across Broad Ionic Environments",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/41347896/",
+    "publication_date": "2025-12-05 online; 2026-02 issue",
+    "access_date": "2026-11-27",
+    "evidence_class": "PUBLISHED_EVIDENCE",
+    "review_depth": "sections_reviewed",
+    "reviewed_sections": [
+      "Abstract"
+    ],
+    "supported_claims": [
+      "Ag/AgX reversible mesh electrodes, KI/AgI comparator; 26.0 µA/cm² current density sustained 160 h and reported power density above 3.9 mW/m²; charge inversion and ion-electron conversion investigated."
+    ],
+    "limitations": [
+      "Abstract does not establish equal-condition loaded current and power, full electrode and salt inventory closure, continuous regeneration, marine seawater performance or full footprint; not evidence of purely evaporation-derived power."
+    ],
+    "access_status": "Public abstract reviewed"
+  },
+  {
+    "id": "CTEG-NERNST-AGCL",
+    "title": "Reference electrodes: silver/silver chloride half-cell potential",
+    "url": "https://chem.libretexts.org/Bookshelves/Analytical_Chemistry/Instrumental_Analysis_%28LibreTexts%29/23%3A_Potentiometry/23.01%3A_Reference_Electrodes",
+    "publication_date": "Textbook online chapter; date not confirmed",
+    "access_date": "2026-11-27",
+    "evidence_class": "PUBLISHED_EVIDENCE",
+    "review_depth": "sections_reviewed",
+    "reviewed_sections": [
+      "Silver/silver chloride electrodes section"
+    ],
+    "supported_claims": [
+      "AgCl(s)+e− ⇌ Ag(s)+Cl−; potential depends on chloride activity through the Nernst equation."
+    ],
+    "limitations": [
+      "Idealized equilibrium half-cell potential; does not include liquid-junction terms or predict a complete generator's voltage/current."
+    ],
+    "access_status": "Public textbook section reviewed"
+  },
+  {
+    "id": "CTEG-HERMETIC-2024",
+    "title": "Hermetic hydrovoltaic cell sustained by internal water circulation",
+    "url": "https://www.nature.com/articles/s41467-024-54216-y",
+    "publication_date": "2024-11-12",
+    "access_date": "2026-11-27",
+    "evidence_class": "PUBLISHED_EVIDENCE",
+    "review_depth": "sections_reviewed",
+    "reviewed_sections": [
+      "Abstract; indexed Fig.3 section on environmental factors, temperature and electrode controls"
+    ],
+    "supported_claims": [
+      "Authors report a closed water inventory with a wicking bilayer, voltage near 160 mV across 10–50 C and short-circuit current 146–411 nA; Au/Pt/carbon comparison; nearly-zero eventual open-circuit voltage during near-constant 0 C ice bath."
+    ],
+    "limitations": [
+      "Separate voltage/current observations, no established matched-load continuous net energy in Halifax, constant-temperature control at 0 C also changes kinetics; external thermal fluctuations or heat gradients are required; mechanism and complete energy/charge ledger unqualified."
+    ],
+    "access_status": "Indexed public article sections; direct publisher open blocked"
+  },
+  {
+    "id": "CTEG-ARCHIVE-PREVIEW-2024",
+    "title": "Zenodo 15389866 v2 Data.zip file preview",
+    "url": "https://zenodo.org/records/15389866/preview/Data.zip?include_deleted=0",
+    "publication_date": "v2 record created 2025-05-12",
+    "access_date": "2026-11-27",
+    "evidence_class": "PUBLISHED_EVIDENCE",
+    "review_depth": "landing_page_review",
+    "reviewed_sections": [
+      "Public archive listing: figure workbooks, Raw Data/I-V and Power, electrochemical impedance, VOC concentration and pH, README paths"
+    ],
+    "supported_claims": [
+      "Public preview lists 5 main figure workbooks (2–6), 10 sample-specific IV workbooks S1/S4–S12, EIS, concentration and pH sources and MATLAB files; source licence CC BY 4.0 in parent record."
+    ],
+    "limitations": [
+      "Listing is not an inspected workbook, numeric result, checksum verification or independent reproduction; authors' code will not be executed."
+    ],
+    "access_status": "Public archive preview and record reviewed; local DNS download failed"
   }
 ]

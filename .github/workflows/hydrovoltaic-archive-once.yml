@@ -1,0 +1,26 @@
+name: One-shot hydrovoltaic published-data inventory
+on:
+  push:
+    branches: ['research/halifax-coastal-thermal-001-20261127']
+    paths: ['.github/workflows/hydrovoltaic-archive-once.yml']
+permissions:
+  contents: read
+jobs:
+  inventory:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@v4
+      - name: Inspect publisher-pinned Zenodo v2 archive (Anwar and Tagliabue, CC BY 4.0)
+        run: |
+          tmp=$(mktemp)
+          trap 'rm -f "$tmp"' EXIT
+          curl --fail --silent --show-error --location --proto '=https' --proto-redir '=https' --max-redirs 3 --max-time 35 --max-filesize 10000000 --output "$tmp" 'https://zenodo.org/records/15389866/files/Data.zip?download=1'
+          python -m research.coastal_thermal.inspect_hydrovoltaic_archive "$tmp" > hydrovoltaic-inventory.json
+          cat hydrovoltaic-inventory.json
+      - uses: actions/upload-artifact@v4
+        if: success()
+        with:
+          name: hydrovoltaic-2024-v2-inventory
+          path: hydrovoltaic-inventory.json
+          retention-days: 7
