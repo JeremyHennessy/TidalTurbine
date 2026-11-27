@@ -1,3 +1,4 @@
+# Bounded rerun after confirmed missing-field parser defect; no automatic retries.
 name: One-shot Halifax 2025 coastal climate screen
 on:
   push:

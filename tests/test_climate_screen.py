@@ -23,3 +23,9 @@ class ClimateTests(unittest.TestCase):
         raw=b'time,air_temp_avg,surface_temp_avg,wind_spd_avg,precise_lat,precise_lon\nUTC,degree_C,degree_C,m s-1,degrees_north,degrees_east\n2025-01-01T04:05:00Z,5,8,2,44.5559,-63.54446\n2025-01-01T04:35:00Z,7,10,4,44.5559,-63.54446\n2025-01-01T05:00:00Z,7,10,4,45,-63.54446\n'
         rows,bad=marine(raw);self.assertEqual(list(rows.values()),[(6,9,3)]);self.assertEqual(bad,{'position':1})
         with self.assertRaises(ValueError):marine(raw.replace(b'degree_C',b'F'))
+
+    def test_missing_quality_flag_is_not_blank(self):
+        raw=(HEADER+'8205092,SHEARWATER RCS,2025-01-01 00:00,10,80,36,,\n').encode()
+        rows,bad,n=land(raw,1)
+        self.assertEqual(rows,{})
+        self.assertEqual(bad,{'malformed_or_short_row':1})

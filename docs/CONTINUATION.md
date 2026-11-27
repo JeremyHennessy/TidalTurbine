@@ -1,3 +1,7 @@
+## 2026-11-27 — CLIMATE-012 parser correction
+
+Run 46058143344 failed on a None quality flag after ECCC CSV parsing began. Reject and count missing required fields; actual 5 local tests passed. One bounded rerun triggered by workflow change; no accepted data summary yet. See climate report; main/app unchanged.
+
 ## 2026-11-27 — CLIMATE-012 annual resource candidate
 
 Parent 155348b66a64005e5c93140b39ad2dadd3328be2; main unchanged; open PR8 preserved. Report docs/HALIFAX_CVG_CLIMATE_2025_20261127.md. Prior exact Python jobs passed (46057684537), inherited browser install failure. Local four tests passed and acquisition syntax checked. New bounded 2025 ECCC Shearwater RCS hourly humidity/air/wind and SmartAtlantic Herring Cove temperature/position query; strict identity, flags, units, UTC LST conversion and coverage, no interpolation. Model solves simplified evaporative cooling heat balance for direct feed, land-only and separately cross-station water heat scenario, 1/5 MPa assumed suction. Local DNS blocked; hosted acquisition/CI pending. Next inspect receipts, actual paired coverage and source assumptions; compare common-hour sensitivities; measure/qualify real passive head/flux and salt/charge closure before physical request. Three literature/source records, 114 total. No annual yield, field work, purchase or main/app changes.

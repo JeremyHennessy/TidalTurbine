@@ -75,6 +75,8 @@ def land(raw, month):
         raise ValueError('ECCC CSV schema mismatch; columns '+repr(reader.fieldnames)[:300])
     out={}; bad=Counter(); seen=set(); duplicate=set()
     for r in reader:
+        if any(r.get(k) is None for k in required):
+            bad['malformed_or_short_row']+=1; continue
         if r['Climate ID']!='8205092' or r['Station Name'].upper().strip()!='SHEARWATER RCS':
             raise ValueError('wrong station')
         t=datetime.strptime(r['Date/Time (LST)'],'%Y-%m-%d %H:%M').replace(tzinfo=LST)
