@@ -1201,5 +1201,62 @@
       "Published figures and measured thrust/rpm summary belong to the same author campaign but may cover different durations; do not merge into a single matched numerical performance condition."
     ],
     "access_status": "Public 10-page PDF text inspected through web; screenshot attempts unsuccessful; no original raw archives, READMEs or synchronized timestamps acquired."
+  },
+  {
+    "id": "CTEG-NDBC-001",
+    "title": "Halifax Harbour station 44258 — NDBC SAR six-hour summaries",
+    "url": "https://www.ndbc.noaa.gov/sar.php?station=44258",
+    "publication_date": "Dynamic; displayed 2026-11-22 to 2026-11-26 UTC blocks",
+    "access_date": "2026-11-27",
+    "evidence_class": "PUBLISHED_EVIDENCE",
+    "review_depth": "sections_reviewed",
+    "reviewed_sections": [
+      "Twenty displayed SAR block summaries; six-hour averaging convention"
+    ],
+    "supported_claims": [
+      "Published rounded air and water temperatures show changing gradient and sign; calculated derived statistics in THERMAL-001."
+    ],
+    "limitations": [
+      "Station 44258 differs from Herring Cove; no raw matched series; unequal sample counts and rounding; source QC not independently established; not annual evidence."
+    ],
+    "access_status": "Public HTML table; raw archive not acquired"
+  },
+  {
+    "id": "CTEG-HERRING-001",
+    "title": "COVE SmartAtlantic Herring Cove SMA_halifax ERDDAP metadata",
+    "url": "https://www.smartatlantic.ca/erddap/info/SMA_halifax/index.html",
+    "publication_date": "Dynamic dataset metadata, reported time coverage end 2026-09-04",
+    "access_date": "2026-11-27",
+    "evidence_class": "PUBLISHED_EVIDENCE",
+    "review_depth": "sections_reviewed",
+    "reviewed_sections": [
+      "Station summary, date and coordinates, precise position, air_temp_avg and surface_temp_avg metadata, license"
+    ],
+    "supported_claims": [
+      "Nominal station 44.5559 N, -63.54446666666667 longitude, air and sea temperatures in degree_C, metadata includes out-of-region locations and implausible temperature extremes."
+    ],
+    "limitations": [
+      "Start-date conflict; station hardware description lists humidity and dew point but reviewed variable listing does not expose them; source QC and original observations not acquired."
+    ],
+    "access_status": "Public metadata HTML; CSV acquisition blocked"
+  },
+  {
+    "id": "CTEG-TMG-001",
+    "title": "Thermomagnetic generators for ultra-low-grade marine thermal energy harvesting",
+    "url": "https://www.nature.com/articles/s44172-025-00542-y",
+    "publication_date": "2025",
+    "access_date": "2026-11-27",
+    "evidence_class": "PUBLISHED_EVIDENCE",
+    "review_depth": "sections_reviewed",
+    "reviewed_sections": [
+      "Power in context"
+    ],
+    "supported_claims": [
+      "Reported 2.05 mW still-air and 6.7 mW under 1 m/s wind with reservoir temperatures 30 and 22.5 C."
+    ],
+    "limitations": [
+      "Selected passage only; different temperature regime and area definition; not Halifax yield, lifetime or comparative installation cost."
+    ],
+    "access_status": "Public article excerpt"
   }
 ]
