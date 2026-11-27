@@ -1,3 +1,7 @@
+## 2026-11-27 — IV-007 exact-source reproduction receipt
+
+Code commit 3564772c0d6d15f1adf46d9c664dc174a20d2656; run 46053706336 succeeded on pinned source; 71 blocks/213 curves/4452 complete paired observations; both signed VI extrema retained. Figure 6B 0.1 M 0.0773295 W/m² reproduces rounded headline, 0.001 M 0.0823805 W/m², no optimum claim. Derived report reports/CTEG-IV-007.json and docs/HALIFAX_CVG_IV_REPRODUCTION_20261127.md. S7 partial rows and absent S2/S3 preserved; current sign, units, area and raw-to-figure normalization unqualified. Exact CI 46053706078 both Python jobs passed, 238 total/13 skipped on 3.12; inherited browser setup failure. Next: qualify paper methods/normalization and S7 row structure, independently derive Figure 6B from paired curves if possible, then qualify full-cycle energy/charge and marine climate. No main/UI/physical changes.
+
 ## 2026-11-27 — IV-007 schema receipt and signed-replay candidate
 
 Checked research parent 8dd5b7a60be4aa5dc9cfc6c6a4b35d78be5bbed0. Hosted schema run 46053499988 read 16 workbooks; geometry and concentration headers inspected; Figure 6B row at .001 M reports .0823805 W/m²; 0.1 M headline not reproduced. New signed IV replay candidate, six isolated tests passed; exact hosted results pending. Report docs/HALIFAX_CVG_IV_REPRODUCTION_20261127.md. Next verify signed replay, all Figure 6B rows, current convention and area, then physical/energy boundary. No main/UI or physical changes.
