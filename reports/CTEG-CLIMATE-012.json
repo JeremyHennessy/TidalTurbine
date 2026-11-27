@@ -1,0 +1,866 @@
+{
+  "schema": "CTEG-CLIMATE-012",
+  "status": "observational input screening plus conditional modeled output; not an annual site forecast",
+  "source_attribution": [
+    "Environment and Climate Change Canada, Shearwater RCS climate ID 8205092, 2025 hourly CSVs",
+    "COVE / SmartAtlantic, Herring Cove SMA_halifax, CC BY 4.0, 2025 LST-aligned subset"
+  ],
+  "code_commit": "5151bc861280006017d14994a3c9ba1ac9b75b2c",
+  "workflow_run": 46058252345,
+  "source_receipt": {
+    "year": 2025,
+    "receipts": [
+      {
+        "url": "https://climate.weather.gc.ca/climate_data/bulk_data_e.html?format=csv&stationID=47187&Year=2025&Month=1&Day=1&timeframe=1",
+        "curl_code": 0,
+        "response": "200|application/force-download|https://climate.weather.gc.ca/climate_data/bulk_data_e.html?format=csv&stationID=47187&Year=2025&Month=1&Day=1&timeframe=1",
+        "error": "",
+        "bytes": 133838,
+        "sha256": "7b306ff3c6d897da6e47edacc7d9f2715ef5690fb14c4b56807872289427c6e2",
+        "source": "ECCC",
+        "month": 1,
+        "accepted": 731,
+        "distinct_hours": 731,
+        "rejected": {
+          "malformed_or_short_row": 13
+        }
+      },
+      {
+        "url": "https://climate.weather.gc.ca/climate_data/bulk_data_e.html?format=csv&stationID=47187&Year=2025&Month=2&Day=1&timeframe=1",
+        "curl_code": 0,
+        "response": "200|application/force-download|https://climate.weather.gc.ca/climate_data/bulk_data_e.html?format=csv&stationID=47187&Year=2025&Month=2&Day=1&timeframe=1",
+        "error": "",
+        "bytes": 121592,
+        "sha256": "ec5be3d85e2341577191b1be738c3c35d68d5a8b48dbc91f9f4d6f2c35411332",
+        "source": "ECCC",
+        "month": 2,
+        "accepted": 666,
+        "distinct_hours": 666,
+        "rejected": {
+          "malformed_or_short_row": 6
+        }
+      },
+      {
+        "url": "https://climate.weather.gc.ca/climate_data/bulk_data_e.html?format=csv&stationID=47187&Year=2025&Month=3&Day=1&timeframe=1",
+        "curl_code": 0,
+        "response": "200|application/force-download|https://climate.weather.gc.ca/climate_data/bulk_data_e.html?format=csv&stationID=47187&Year=2025&Month=3&Day=1&timeframe=1",
+        "error": "",
+        "bytes": 132362,
+        "sha256": "8673a2249219deb937bcfd7f0c77463ec3f012d01279540047f45e1f600af190",
+        "source": "ECCC",
+        "month": 3,
+        "accepted": 156,
+        "distinct_hours": 744,
+        "rejected": {
+          "flagged": 588
+        }
+      },
+      {
+        "url": "https://climate.weather.gc.ca/climate_data/bulk_data_e.html?format=csv&stationID=47187&Year=2025&Month=4&Day=1&timeframe=1",
+        "curl_code": 0,
+        "response": "200|application/force-download|https://climate.weather.gc.ca/climate_data/bulk_data_e.html?format=csv&stationID=47187&Year=2025&Month=4&Day=1&timeframe=1",
+        "error": "",
+        "bytes": 128150,
+        "sha256": "ddc50e34ed4f13e80e585dbfa654c895cff54d4a051f554994d478d592568b96",
+        "source": "ECCC",
+        "month": 4,
+        "accepted": 702,
+        "distinct_hours": 717,
+        "rejected": {
+          "flagged": 15,
+          "malformed_or_short_row": 3
+        }
+      },
+      {
+        "url": "https://climate.weather.gc.ca/climate_data/bulk_data_e.html?format=csv&stationID=47187&Year=2025&Month=5&Day=1&timeframe=1",
+        "curl_code": 0,
+        "response": "200|application/force-download|https://climate.weather.gc.ca/climate_data/bulk_data_e.html?format=csv&stationID=47187&Year=2025&Month=5&Day=1&timeframe=1",
+        "error": "",
+        "bytes": 132642,
+        "sha256": "ec922a50a800d9afbb8a36f033534949ad75abd6d10c1585be9797800d96911d",
+        "source": "ECCC",
+        "month": 5,
+        "accepted": 741,
+        "distinct_hours": 741,
+        "rejected": {
+          "malformed_or_short_row": 3
+        }
+      },
+      {
+        "url": "https://climate.weather.gc.ca/climate_data/bulk_data_e.html?format=csv&stationID=47187&Year=2025&Month=6&Day=1&timeframe=1",
+        "curl_code": 0,
+        "response": "200|application/force-download|https://climate.weather.gc.ca/climate_data/bulk_data_e.html?format=csv&stationID=47187&Year=2025&Month=6&Day=1&timeframe=1",
+        "error": "",
+        "bytes": 129166,
+        "sha256": "c15283ce161d6db4e26d501ce3d7e9517fc6f6232d4ae99c088d22d1f089c54c",
+        "source": "ECCC",
+        "month": 6,
+        "accepted": 719,
+        "distinct_hours": 719,
+        "rejected": {
+          "malformed_or_short_row": 1
+        }
+      },
+      {
+        "url": "https://climate.weather.gc.ca/climate_data/bulk_data_e.html?format=csv&stationID=47187&Year=2025&Month=7&Day=1&timeframe=1",
+        "curl_code": 0,
+        "response": "200|application/force-download|https://climate.weather.gc.ca/climate_data/bulk_data_e.html?format=csv&stationID=47187&Year=2025&Month=7&Day=1&timeframe=1",
+        "error": "",
+        "bytes": 134123,
+        "sha256": "a977307ea7edade550b1937b42d45613c67936501a8762e36b24eee7e8c1a5cb",
+        "source": "ECCC",
+        "month": 7,
+        "accepted": 744,
+        "distinct_hours": 744,
+        "rejected": {}
+      },
+      {
+        "url": "https://climate.weather.gc.ca/climate_data/bulk_data_e.html?format=csv&stationID=47187&Year=2025&Month=8&Day=1&timeframe=1",
+        "curl_code": 0,
+        "response": "200|application/force-download|https://climate.weather.gc.ca/climate_data/bulk_data_e.html?format=csv&stationID=47187&Year=2025&Month=8&Day=1&timeframe=1",
+        "error": "",
+        "bytes": 133332,
+        "sha256": "c2f984c6ceec11825f16ae9c037ab02174527c5c7674542ac187ca7599296f9a",
+        "source": "ECCC",
+        "month": 8,
+        "accepted": 737,
+        "distinct_hours": 737,
+        "rejected": {
+          "malformed_or_short_row": 7
+        }
+      },
+      {
+        "url": "https://climate.weather.gc.ca/climate_data/bulk_data_e.html?format=csv&stationID=47187&Year=2025&Month=9&Day=1&timeframe=1",
+        "curl_code": 0,
+        "response": "200|application/force-download|https://climate.weather.gc.ca/climate_data/bulk_data_e.html?format=csv&stationID=47187&Year=2025&Month=9&Day=1&timeframe=1",
+        "error": "",
+        "bytes": 129425,
+        "sha256": "e7a05b8064b579d1ea9491bed564d41886a7a997f12cd101259830e8b71eb6a6",
+        "source": "ECCC",
+        "month": 9,
+        "accepted": 720,
+        "distinct_hours": 720,
+        "rejected": {}
+      },
+      {
+        "url": "https://climate.weather.gc.ca/climate_data/bulk_data_e.html?format=csv&stationID=47187&Year=2025&Month=10&Day=1&timeframe=1",
+        "curl_code": 0,
+        "response": "200|application/force-download|https://climate.weather.gc.ca/climate_data/bulk_data_e.html?format=csv&stationID=47187&Year=2025&Month=10&Day=1&timeframe=1",
+        "error": "",
+        "bytes": 133143,
+        "sha256": "e853ac3f58571ae68e7f335c77394d1571fb756ecfeb34ce5e8809dd62180842",
+        "source": "ECCC",
+        "month": 10,
+        "accepted": 744,
+        "distinct_hours": 744,
+        "rejected": {}
+      },
+      {
+        "url": "https://climate.weather.gc.ca/climate_data/bulk_data_e.html?format=csv&stationID=47187&Year=2025&Month=11&Day=1&timeframe=1",
+        "curl_code": 0,
+        "response": "200|application/force-download|https://climate.weather.gc.ca/climate_data/bulk_data_e.html?format=csv&stationID=47187&Year=2025&Month=11&Day=1&timeframe=1",
+        "error": "",
+        "bytes": 128520,
+        "sha256": "a1ee98123690228d76911a9b5152329281966af208efaa0b87fa8a20e537267c",
+        "source": "ECCC",
+        "month": 11,
+        "accepted": 720,
+        "distinct_hours": 720,
+        "rejected": {}
+      },
+      {
+        "url": "https://climate.weather.gc.ca/climate_data/bulk_data_e.html?format=csv&stationID=47187&Year=2025&Month=12&Day=1&timeframe=1",
+        "curl_code": 0,
+        "response": "200|application/force-download|https://climate.weather.gc.ca/climate_data/bulk_data_e.html?format=csv&stationID=47187&Year=2025&Month=12&Day=1&timeframe=1",
+        "error": "",
+        "bytes": 134883,
+        "sha256": "1b6ae5045f053e180e54ec0fe544b62559fa7243e6e05410c6070a67753b52e3",
+        "source": "ECCC",
+        "month": 12,
+        "accepted": 734,
+        "distinct_hours": 744,
+        "rejected": {
+          "flagged": 10
+        }
+      },
+      {
+        "url": "https://www.smartatlantic.ca/erddap/tabledap/SMA_halifax.csv?time,air_temp_avg,surface_temp_avg,wind_spd_avg,precise_lat,precise_lon&time%3E=2025-01-01T04:00:00Z&time%3C2026-01-01T04:00:00Z",
+        "curl_code": 0,
+        "response": "200|text/csv;charset=ISO-8859-1|https://www.smartatlantic.ca/erddap/tabledap/SMA_halifax.csv?time,air_temp_avg,surface_temp_avg,wind_spd_avg,precise_lat,precise_lon&time%3E=2025-01-01T04:00:00Z&time%3C2026-01-01T04:00:00Z",
+        "error": "",
+        "bytes": 963040,
+        "sha256": "a23498413f3d4270c2032fad2cafbb9d9178c2c0834dc1beb2e5a9af76e05cbb",
+        "source": "SmartAtlantic"
+      }
+    ],
+    "atmospheric": {
+      "mode": "land_air_only_proxy",
+      "hours": 8114,
+      "expected_hours": 8760,
+      "coverage": 0.9262557077625571,
+      "months": {
+        "1": {
+          "hours": 731,
+          "expected_hours": 744,
+          "coverage": 0.9825268817204301,
+          "mean_temp_c": -3.090971272229822,
+          "mean_rh_percent": 75.89603283173734,
+          "mean_wind_m_s": 4.0534275725794195,
+          "rh_ge_95_hours": 73,
+          "air_le_0_hours": 522,
+          "1MPa": {
+            "observed_hour_energy_wh_m2": 0.050869850078446445,
+            "mean_mw_m2": 0.0695893981921292,
+            "positive_hours": 100,
+            "ge_1mW_hours": 12
+          },
+          "5MPa": {
+            "observed_hour_energy_wh_m2": 0.20946520782881714,
+            "mean_mw_m2": 0.2865461119409263,
+            "positive_hours": 104,
+            "ge_1mW_hours": 67
+          }
+        },
+        "2": {
+          "hours": 666,
+          "expected_hours": 672,
+          "coverage": 0.9910714285714286,
+          "mean_temp_c": -4.078078078078078,
+          "mean_rh_percent": 72.05255255255256,
+          "mean_wind_m_s": 4.162912912912913,
+          "rh_ge_95_hours": 80,
+          "air_le_0_hours": 511,
+          "1MPa": {
+            "observed_hour_energy_wh_m2": 0.0449724375961195,
+            "mean_mw_m2": 0.06752618257675601,
+            "positive_hours": 82,
+            "ge_1mW_hours": 15
+          },
+          "5MPa": {
+            "observed_hour_energy_wh_m2": 0.1940856592716648,
+            "mean_mw_m2": 0.2914199088163135,
+            "positive_hours": 83,
+            "ge_1mW_hours": 41
+          }
+        },
+        "3": {
+          "hours": 156,
+          "expected_hours": 744,
+          "coverage": 0.20967741935483872,
+          "mean_temp_c": -0.25064102564102564,
+          "mean_rh_percent": 77.83333333333333,
+          "mean_wind_m_s": 4.189814814814815,
+          "rh_ge_95_hours": 67,
+          "air_le_0_hours": 62,
+          "1MPa": {
+            "observed_hour_energy_wh_m2": 0.008024057621014288,
+            "mean_mw_m2": 0.05143626680137364,
+            "positive_hours": 43,
+            "ge_1mW_hours": 1
+          },
+          "5MPa": {
+            "observed_hour_energy_wh_m2": 0.03184479900809937,
+            "mean_mw_m2": 0.20413332697499595,
+            "positive_hours": 45,
+            "ge_1mW_hours": 10
+          }
+        },
+        "4": {
+          "hours": 702,
+          "expected_hours": 720,
+          "coverage": 0.975,
+          "mean_temp_c": 5.123361823361823,
+          "mean_rh_percent": 76.06837606837607,
+          "mean_wind_m_s": 3.6870845204178537,
+          "rh_ge_95_hours": 174,
+          "air_le_0_hours": 63,
+          "1MPa": {
+            "observed_hour_energy_wh_m2": 0.5636398454342226,
+            "mean_mw_m2": 0.8029057627268129,
+            "positive_hours": 506,
+            "ge_1mW_hours": 193
+          },
+          "5MPa": {
+            "observed_hour_energy_wh_m2": 2.669744710678989,
+            "mean_mw_m2": 3.8030551434173634,
+            "positive_hours": 512,
+            "ge_1mW_hours": 367
+          }
+        },
+        "5": {
+          "hours": 741,
+          "expected_hours": 744,
+          "coverage": 0.9959677419354839,
+          "mean_temp_c": 10.486774628879893,
+          "mean_rh_percent": 77.77462887989203,
+          "mean_wind_m_s": 3.3213375318638474,
+          "rh_ge_95_hours": 254,
+          "air_le_0_hours": 0,
+          "1MPa": {
+            "observed_hour_energy_wh_m2": 0.7397002601793865,
+            "mean_mw_m2": 0.9982459651543677,
+            "positive_hours": 541,
+            "ge_1mW_hours": 259
+          },
+          "5MPa": {
+            "observed_hour_energy_wh_m2": 3.517645707342383,
+            "mean_mw_m2": 4.7471601988426215,
+            "positive_hours": 541,
+            "ge_1mW_hours": 420
+          }
+        },
+        "6": {
+          "hours": 719,
+          "expected_hours": 720,
+          "coverage": 0.9986111111111111,
+          "mean_temp_c": 15.578025034770514,
+          "mean_rh_percent": 76.03337969401947,
+          "mean_wind_m_s": 2.5,
+          "rh_ge_95_hours": 190,
+          "air_le_0_hours": 0,
+          "1MPa": {
+            "observed_hour_energy_wh_m2": 0.7917190105348809,
+            "mean_mw_m2": 1.1011390967105437,
+            "positive_hours": 585,
+            "ge_1mW_hours": 283
+          },
+          "5MPa": {
+            "observed_hour_energy_wh_m2": 3.7607009305130403,
+            "mean_mw_m2": 5.230460264969458,
+            "positive_hours": 585,
+            "ge_1mW_hours": 455
+          }
+        },
+        "7": {
+          "hours": 744,
+          "expected_hours": 744,
+          "coverage": 1,
+          "mean_temp_c": 19.108198924731184,
+          "mean_rh_percent": 79.23924731182795,
+          "mean_wind_m_s": 2.1725657108721625,
+          "rh_ge_95_hours": 178,
+          "air_le_0_hours": 0,
+          "1MPa": {
+            "observed_hour_energy_wh_m2": 0.7160776730158658,
+            "mean_mw_m2": 0.9624699906127228,
+            "positive_hours": 630,
+            "ge_1mW_hours": 268
+          },
+          "5MPa": {
+            "observed_hour_energy_wh_m2": 3.314770423704758,
+            "mean_mw_m2": 4.455336591001019,
+            "positive_hours": 630,
+            "ge_1mW_hours": 497
+          }
+        },
+        "8": {
+          "hours": 737,
+          "expected_hours": 744,
+          "coverage": 0.9905913978494624,
+          "mean_temp_c": 18.810312075983717,
+          "mean_rh_percent": 73.46811397557666,
+          "mean_wind_m_s": 2.3873058947685815,
+          "rh_ge_95_hours": 108,
+          "air_le_0_hours": 0,
+          "1MPa": {
+            "observed_hour_energy_wh_m2": 0.9360591745426955,
+            "mean_mw_m2": 1.2700938596237388,
+            "positive_hours": 687,
+            "ge_1mW_hours": 323
+          },
+          "5MPa": {
+            "observed_hour_energy_wh_m2": 4.432175671503181,
+            "mean_mw_m2": 6.0138068812797565,
+            "positive_hours": 687,
+            "ge_1mW_hours": 534
+          }
+        },
+        "9": {
+          "hours": 720,
+          "expected_hours": 720,
+          "coverage": 1,
+          "mean_temp_c": 16.890833333333333,
+          "mean_rh_percent": 76.43611111111112,
+          "mean_wind_m_s": 2.287422839506173,
+          "rh_ge_95_hours": 125,
+          "air_le_0_hours": 0,
+          "1MPa": {
+            "observed_hour_energy_wh_m2": 0.7055619870032176,
+            "mean_mw_m2": 0.9799472041711356,
+            "positive_hours": 656,
+            "ge_1mW_hours": 285
+          },
+          "5MPa": {
+            "observed_hour_energy_wh_m2": 3.2660928894946037,
+            "mean_mw_m2": 4.536240124298061,
+            "positive_hours": 656,
+            "ge_1mW_hours": 497
+          }
+        },
+        "10": {
+          "hours": 744,
+          "expected_hours": 744,
+          "coverage": 1,
+          "mean_temp_c": 12.223118279569892,
+          "mean_rh_percent": 76.95698924731182,
+          "mean_wind_m_s": 3.4233124253285543,
+          "rh_ge_95_hours": 46,
+          "air_le_0_hours": 0,
+          "1MPa": {
+            "observed_hour_energy_wh_m2": 0.69957840715719,
+            "mean_mw_m2": 0.9402935580069758,
+            "positive_hours": 729,
+            "ge_1mW_hours": 259
+          },
+          "5MPa": {
+            "observed_hour_energy_wh_m2": 3.1308785237723646,
+            "mean_mw_m2": 4.208170058833823,
+            "positive_hours": 729,
+            "ge_1mW_hours": 609
+          }
+        },
+        "11": {
+          "hours": 720,
+          "expected_hours": 720,
+          "coverage": 1,
+          "mean_temp_c": 5.209305555555556,
+          "mean_rh_percent": 78.68333333333334,
+          "mean_wind_m_s": 3.560956790123457,
+          "rh_ge_95_hours": 105,
+          "air_le_0_hours": 39,
+          "1MPa": {
+            "observed_hour_energy_wh_m2": 0.4424086898084818,
+            "mean_mw_m2": 0.6144565136228913,
+            "positive_hours": 581,
+            "ge_1mW_hours": 159
+          },
+          "5MPa": {
+            "observed_hour_energy_wh_m2": 1.9724393233974578,
+            "mean_mw_m2": 2.739499060274247,
+            "positive_hours": 585,
+            "ge_1mW_hours": 435
+          }
+        },
+        "12": {
+          "hours": 734,
+          "expected_hours": 744,
+          "coverage": 0.9865591397849462,
+          "mean_temp_c": -1.4369209809264305,
+          "mean_rh_percent": 75.92506811989101,
+          "mean_wind_m_s": 4.3176657584014535,
+          "rh_ge_95_hours": 149,
+          "air_le_0_hours": 463,
+          "1MPa": {
+            "observed_hour_energy_wh_m2": 0.08173559728736128,
+            "mean_mw_m2": 0.11135639957406168,
+            "positive_hours": 145,
+            "ge_1mW_hours": 29
+          },
+          "5MPa": {
+            "observed_hour_energy_wh_m2": 0.3521392977635351,
+            "mean_mw_m2": 0.4797538116669416,
+            "positive_hours": 147,
+            "ge_1mW_hours": 79
+          }
+        }
+      },
+      "status": "conditional observed-hour scenario; not measured electrical output or qualified annual site forecast"
+    },
+    "marine": {
+      "screened_hours": 8020,
+      "coverage": 0.9155251141552512,
+      "rejected": {
+        "invalid_or_missing": 1041,
+        "position": 2,
+        "range": 55
+      }
+    },
+    "paired": {
+      "mode": "cross_station_seawater_heat_proxy",
+      "hours": 7384,
+      "expected_hours": 8760,
+      "coverage": 0.8429223744292238,
+      "months": {
+        "1": {
+          "hours": 730,
+          "expected_hours": 744,
+          "coverage": 0.9811827956989247,
+          "mean_temp_c": -3.0889041095890413,
+          "mean_rh_percent": 75.87808219178082,
+          "mean_wind_m_s": 4.057077625570776,
+          "rh_ge_95_hours": 73,
+          "air_le_0_hours": 521,
+          "1MPa": {
+            "observed_hour_energy_wh_m2": 0.09983546424867326,
+            "mean_mw_m2": 0.13676090992968942,
+            "positive_hours": 143,
+            "ge_1mW_hours": 34
+          },
+          "5MPa": {
+            "observed_hour_energy_wh_m2": 0.445412950380167,
+            "mean_mw_m2": 0.6101547265481739,
+            "positive_hours": 146,
+            "ge_1mW_hours": 110
+          },
+          "mean_sea_c": 2.8171232876712327
+        },
+        "2": {
+          "hours": 663,
+          "expected_hours": 672,
+          "coverage": 0.9866071428571429,
+          "mean_temp_c": -4.092760180995475,
+          "mean_rh_percent": 71.94268476621417,
+          "mean_wind_m_s": 4.155354449472097,
+          "rh_ge_95_hours": 77,
+          "air_le_0_hours": 508,
+          "1MPa": {
+            "observed_hour_energy_wh_m2": 0.03785396818332922,
+            "mean_mw_m2": 0.05709497463548903,
+            "positive_hours": 78,
+            "ge_1mW_hours": 10
+          },
+          "5MPa": {
+            "observed_hour_energy_wh_m2": 0.15998737861221912,
+            "mean_mw_m2": 0.24130826336684635,
+            "positive_hours": 79,
+            "ge_1mW_hours": 40
+          },
+          "mean_sea_c": 0.9883107088989442
+        },
+        "3": {
+          "hours": 156,
+          "expected_hours": 744,
+          "coverage": 0.20967741935483872,
+          "mean_temp_c": -0.25064102564102564,
+          "mean_rh_percent": 77.83333333333333,
+          "mean_wind_m_s": 4.189814814814815,
+          "rh_ge_95_hours": 67,
+          "air_le_0_hours": 62,
+          "1MPa": {
+            "observed_hour_energy_wh_m2": 0.007298331707381634,
+            "mean_mw_m2": 0.04678417761142074,
+            "positive_hours": 21,
+            "ge_1mW_hours": 2
+          },
+          "5MPa": {
+            "observed_hour_energy_wh_m2": 0.040588359969336345,
+            "mean_mw_m2": 0.26018179467523295,
+            "positive_hours": 22,
+            "ge_1mW_hours": 11
+          },
+          "mean_sea_c": 1.0951923076923078
+        },
+        "4": {
+          "hours": 702,
+          "expected_hours": 720,
+          "coverage": 0.975,
+          "mean_temp_c": 5.123361823361823,
+          "mean_rh_percent": 76.06837606837607,
+          "mean_wind_m_s": 3.6870845204178537,
+          "rh_ge_95_hours": 174,
+          "air_le_0_hours": 63,
+          "1MPa": {
+            "observed_hour_energy_wh_m2": 0.5365514066521345,
+            "mean_mw_m2": 0.7643182430942087,
+            "positive_hours": 474,
+            "ge_1mW_hours": 188
+          },
+          "5MPa": {
+            "observed_hour_energy_wh_m2": 2.46544358573569,
+            "mean_mw_m2": 3.51202789990839,
+            "positive_hours": 473,
+            "ge_1mW_hours": 376
+          },
+          "mean_sea_c": 2.8883903133903135
+        },
+        "5": {
+          "hours": 741,
+          "expected_hours": 744,
+          "coverage": 0.9959677419354839,
+          "mean_temp_c": 10.486774628879893,
+          "mean_rh_percent": 77.77462887989203,
+          "mean_wind_m_s": 3.3213375318638474,
+          "rh_ge_95_hours": 254,
+          "air_le_0_hours": 0,
+          "1MPa": {
+            "observed_hour_energy_wh_m2": 0.6422886026309212,
+            "mean_mw_m2": 0.8667862383683147,
+            "positive_hours": 437,
+            "ge_1mW_hours": 240
+          },
+          "5MPa": {
+            "observed_hour_energy_wh_m2": 2.996961007044998,
+            "mean_mw_m2": 4.044481790883938,
+            "positive_hours": 434,
+            "ge_1mW_hours": 371
+          },
+          "mean_sea_c": 6.516464237516869
+        },
+        "6": {
+          "hours": 719,
+          "expected_hours": 720,
+          "coverage": 0.9986111111111111,
+          "mean_temp_c": 15.578025034770514,
+          "mean_rh_percent": 76.03337969401947,
+          "mean_wind_m_s": 2.5,
+          "rh_ge_95_hours": 190,
+          "air_le_0_hours": 0,
+          "1MPa": {
+            "observed_hour_energy_wh_m2": 0.5608368411817057,
+            "mean_mw_m2": 0.7800234230621776,
+            "positive_hours": 411,
+            "ge_1mW_hours": 205
+          },
+          "5MPa": {
+            "observed_hour_energy_wh_m2": 2.596671107189396,
+            "mean_mw_m2": 3.611503626132679,
+            "positive_hours": 408,
+            "ge_1mW_hours": 323
+          },
+          "mean_sea_c": 9.451390820584145
+        },
+        "7": {
+          "hours": 743,
+          "expected_hours": 744,
+          "coverage": 0.9986559139784946,
+          "mean_temp_c": 19.113189771197845,
+          "mean_rh_percent": 79.22745625841185,
+          "mean_wind_m_s": 2.171003439509496,
+          "rh_ge_95_hours": 178,
+          "air_le_0_hours": 0,
+          "1MPa": {
+            "observed_hour_energy_wh_m2": 0.3574064358436718,
+            "mean_mw_m2": 0.4810315421852918,
+            "positive_hours": 314,
+            "ge_1mW_hours": 124
+          },
+          "5MPa": {
+            "observed_hour_energy_wh_m2": 1.5887499398250227,
+            "mean_mw_m2": 2.1382906323351585,
+            "positive_hours": 314,
+            "ge_1mW_hours": 228
+          },
+          "mean_sea_c": 11.348788694481831
+        },
+        "8": {
+          "hours": 737,
+          "expected_hours": 744,
+          "coverage": 0.9905913978494624,
+          "mean_temp_c": 18.810312075983717,
+          "mean_rh_percent": 73.46811397557666,
+          "mean_wind_m_s": 2.3873058947685815,
+          "rh_ge_95_hours": 108,
+          "air_le_0_hours": 0,
+          "1MPa": {
+            "observed_hour_energy_wh_m2": 1.1360672064948694,
+            "mean_mw_m2": 1.5414751784190899,
+            "positive_hours": 675,
+            "ge_1mW_hours": 416
+          },
+          "5MPa": {
+            "observed_hour_energy_wh_m2": 5.332125728501553,
+            "mean_mw_m2": 7.234906008821646,
+            "positive_hours": 671,
+            "ge_1mW_hours": 588
+          },
+          "mean_sea_c": 17.61417910447761
+        },
+        "9": {
+          "hours": 696,
+          "expected_hours": 720,
+          "coverage": 0.9666666666666667,
+          "mean_temp_c": 16.77816091954023,
+          "mean_rh_percent": 76.96551724137932,
+          "mean_wind_m_s": 2.2497605363984676,
+          "rh_ge_95_hours": 125,
+          "air_le_0_hours": 0,
+          "1MPa": {
+            "observed_hour_energy_wh_m2": 1.060874025075696,
+            "mean_mw_m2": 1.5242442889018621,
+            "positive_hours": 652,
+            "ge_1mW_hours": 455
+          },
+          "5MPa": {
+            "observed_hour_energy_wh_m2": 4.947137290319114,
+            "mean_mw_m2": 7.107955876895279,
+            "positive_hours": 652,
+            "ge_1mW_hours": 590
+          },
+          "mean_sea_c": 18.65294540229885
+        },
+        "10": {
+          "hours": 744,
+          "expected_hours": 744,
+          "coverage": 1,
+          "mean_temp_c": 12.223118279569892,
+          "mean_rh_percent": 76.95698924731182,
+          "mean_wind_m_s": 3.4233124253285543,
+          "rh_ge_95_hours": 46,
+          "air_le_0_hours": 0,
+          "1MPa": {
+            "observed_hour_energy_wh_m2": 1.1891559923598873,
+            "mean_mw_m2": 1.5983279467202784,
+            "positive_hours": 727,
+            "ge_1mW_hours": 565
+          },
+          "5MPa": {
+            "observed_hour_energy_wh_m2": 5.497256539124533,
+            "mean_mw_m2": 7.388785670866308,
+            "positive_hours": 727,
+            "ge_1mW_hours": 687
+          },
+          "mean_sea_c": 15.181451612903226
+        },
+        "11": {
+          "hours": 689,
+          "expected_hours": 720,
+          "coverage": 0.9569444444444445,
+          "mean_temp_c": 5.328592162554426,
+          "mean_rh_percent": 78.84760522496371,
+          "mean_wind_m_s": 3.594581519109821,
+          "rh_ge_95_hours": 105,
+          "air_le_0_hours": 34,
+          "1MPa": {
+            "observed_hour_energy_wh_m2": 0.8666284571772365,
+            "mean_mw_m2": 1.257806178776831,
+            "positive_hours": 588,
+            "ge_1mW_hours": 403
+          },
+          "5MPa": {
+            "observed_hour_energy_wh_m2": 4.029083508118628,
+            "mean_mw_m2": 5.847726426877544,
+            "positive_hours": 588,
+            "ge_1mW_hours": 570
+          },
+          "mean_sea_c": 9.397169811320754
+        },
+        "12": {
+          "hours": 64,
+          "expected_hours": 744,
+          "coverage": 0.08602150537634409,
+          "mean_temp_c": 3.1390625,
+          "mean_rh_percent": 85.4375,
+          "mean_wind_m_s": 4.765625,
+          "rh_ge_95_hours": 25,
+          "air_le_0_hours": 13,
+          "1MPa": {
+            "observed_hour_energy_wh_m2": 0.03698349025161304,
+            "mean_mw_m2": 0.5778670351814537,
+            "positive_hours": 41,
+            "ge_1mW_hours": 16
+          },
+          "5MPa": {
+            "observed_hour_energy_wh_m2": 0.1576278354885887,
+            "mean_mw_m2": 2.4629349295091982,
+            "positive_hours": 41,
+            "ge_1mW_hours": 35
+          },
+          "mean_sea_c": 7.134375
+        }
+      },
+      "status": "conditional observed-hour scenario; not measured electrical output or qualified annual site forecast"
+    }
+  },
+  "derived_aggregate": {
+    "land": {
+      "hours": 8114,
+      "coverage": 0.9262557077625571,
+      "mean_rh_percent": 76.29763371949717,
+      "rh_ge_95_hours": 1549,
+      "air_le_0_hours": 1660,
+      "scenarios": {
+        "1MPa": {
+          "observed_hour_energy_wh_m2": 5.780346990258882,
+          "mean_mw_m2": 0.7123917907639736,
+          "positive_hours": 5285,
+          "ge_1mW_hours": 2086
+        },
+        "5MPa": {
+          "observed_hour_energy_wh_m2": 26.851983144278897,
+          "mean_mw_m2": 3.3093398008724297,
+          "positive_hours": 5304,
+          "ge_1mW_hours": 4011
+        }
+      }
+    },
+    "paired": {
+      "hours": 7384,
+      "coverage": 0.8429223744292238,
+      "mean_rh_percent": 76.45720476706393,
+      "rh_ge_95_hours": 1422,
+      "air_le_0_hours": 1201,
+      "scenarios": {
+        "1MPa": {
+          "observed_hour_energy_wh_m2": 6.53178022180712,
+          "mean_mw_m2": 0.8845856205047562,
+          "positive_hours": 4561,
+          "ge_1mW_hours": 2658
+        },
+        "5MPa": {
+          "observed_hour_energy_wh_m2": 30.257045230309245,
+          "mean_mw_m2": 4.097649679077634,
+          "positive_hours": 4555,
+          "ge_1mW_hours": 3929
+        }
+      }
+    },
+    "equal_coverage_month_comparison": [
+      {
+        "month": 3,
+        "hours": 156,
+        "land_1mpa_mw_m2": 0.05143626680137364,
+        "paired_1mpa_mw_m2": 0.04678417761142074,
+        "land_5mpa_mw_m2": 0.20413332697499595,
+        "paired_5mpa_mw_m2": 0.26018179467523295
+      },
+      {
+        "month": 4,
+        "hours": 702,
+        "land_1mpa_mw_m2": 0.8029057627268129,
+        "paired_1mpa_mw_m2": 0.7643182430942087,
+        "land_5mpa_mw_m2": 3.8030551434173634,
+        "paired_5mpa_mw_m2": 3.51202789990839
+      },
+      {
+        "month": 5,
+        "hours": 741,
+        "land_1mpa_mw_m2": 0.9982459651543677,
+        "paired_1mpa_mw_m2": 0.8667862383683147,
+        "land_5mpa_mw_m2": 4.7471601988426215,
+        "paired_5mpa_mw_m2": 4.044481790883938
+      },
+      {
+        "month": 6,
+        "hours": 719,
+        "land_1mpa_mw_m2": 1.1011390967105437,
+        "paired_1mpa_mw_m2": 0.7800234230621776,
+        "land_5mpa_mw_m2": 5.230460264969458,
+        "paired_5mpa_mw_m2": 3.611503626132679
+      },
+      {
+        "month": 8,
+        "hours": 737,
+        "land_1mpa_mw_m2": 1.2700938596237388,
+        "paired_1mpa_mw_m2": 1.5414751784190899,
+        "land_5mpa_mw_m2": 6.0138068812797565,
+        "paired_5mpa_mw_m2": 7.234906008821646
+      },
+      {
+        "month": 10,
+        "hours": 744,
+        "land_1mpa_mw_m2": 0.9402935580069758,
+        "paired_1mpa_mw_m2": 1.5983279467202784,
+        "land_5mpa_mw_m2": 4.208170058833823,
+        "paired_5mpa_mw_m2": 7.388785670866308
+      }
+    ]
+  },
+  "limitations": [
+    "Shearwater atmosphere and Herring Cove seawater are spatially separated",
+    "Marine source instrument calibration and source QC not independently established",
+    "Missing and flagged hours excluded, no interpolation",
+    "Dark direct-saline simplified sensible heat and evaporative cooling model with assumed 1 and 5 MPa suction, 14% hydraulic efficiency, 60% delivery, ideal hourly choice, no actual converter, salt closure, or auxiliary consumption",
+    "Compare sea heating only on common hours; full sample aggregates have different denominators",
+    "No measured electric output or annualized result"
+  ]
+}
