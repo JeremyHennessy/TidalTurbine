@@ -1,0 +1,231 @@
+{
+  "source_sha256": "e1dcef4da16126cdf58c8cd5c7d52e312b43ff65f7e1c571b0bac7982a19f27e",
+  "status": "descriptive negative signed-product magnitude only; not output power or causal inference",
+  "duplicate_summaries": [
+    [
+      1,
+      "100 mM KCl",
+      9,
+      "100 mM KCl"
+    ],
+    [
+      1,
+      "1 M KCl",
+      9,
+      "1 M KCl"
+    ]
+  ],
+  "excluded_samples_sensitivity": [
+    1,
+    7,
+    9
+  ],
+  "within_sample_ratios": [
+    {
+      "sample": 4,
+      "ratio_100mM_to_1mM": 2.2630973677485304
+    },
+    {
+      "sample": 5,
+      "ratio_100mM_to_1mM": 2.516664361775688
+    },
+    {
+      "sample": 6,
+      "ratio_100mM_to_1mM": 3.14911455214304
+    },
+    {
+      "sample": 8,
+      "ratio_100mM_to_1mM": 3.2619958529248563
+    },
+    {
+      "sample": 10,
+      "ratio_100mM_to_1mM": 3.023897933923641
+    },
+    {
+      "sample": 11,
+      "ratio_100mM_to_1mM": 1.9974959570139283
+    },
+    {
+      "sample": 12,
+      "ratio_100mM_to_1mM": 4.649948369966072
+    }
+  ],
+  "geometry_contrasts": [
+    {
+      "samples": [
+        8,
+        6
+      ],
+      "condition": "1 mM KCl",
+      "ratio": 1.464667636239199
+    },
+    {
+      "samples": [
+        8,
+        6
+      ],
+      "condition": "100 mM KCl",
+      "ratio": 1.517169247487096
+    },
+    {
+      "samples": [
+        12,
+        10
+      ],
+      "condition": "1 mM KCl",
+      "ratio": 1.6135865943063885
+    },
+    {
+      "samples": [
+        12,
+        10
+      ],
+      "condition": "100 mM KCl",
+      "ratio": 2.4812657430730476
+    },
+    {
+      "samples": [
+        12,
+        4
+      ],
+      "condition": "1 mM KCl",
+      "ratio": 0.5413844876054178
+    },
+    {
+      "samples": [
+        12,
+        4
+      ],
+      "condition": "100 mM KCl",
+      "ratio": 1.112373666083225
+    },
+    {
+      "samples": [
+        12,
+        8
+      ],
+      "condition": "1 mM KCl",
+      "ratio": 0.9898951549312227
+    },
+    {
+      "samples": [
+        12,
+        8
+      ],
+      "condition": "100 mM KCl",
+      "ratio": 1.411087435314341
+    }
+  ],
+  "all_samples": [
+    {
+      "sample": 1,
+      "diameter_nm": 530,
+      "height_um": 1.23,
+      "negative_extremum_magnitude": {
+        "1 mM KCl": 1.0766666666666666e-7,
+        "100 mM KCl": 1.903466666666667e-7,
+        "1 M KCl": 2.6933333333333336e-7
+      },
+      "flagged": true
+    },
+    {
+      "sample": 4,
+      "diameter_nm": 450,
+      "height_um": 1.23,
+      "negative_extremum_magnitude": {
+        "1 mM KCl": 1.0434666666666667e-7,
+        "100 mM KCl": 2.3614666666666666e-7,
+        "1 M KCl": 2.09725e-7
+      },
+      "flagged": false
+    },
+    {
+      "sample": 5,
+      "diameter_nm": 530,
+      "height_um": 2.3,
+      "negative_extremum_magnitude": {
+        "1 mM KCl": 4.820666666666667e-8,
+        "100 mM KCl": 1.2132e-7,
+        "1 M KCl": 2.4611666666666666e-7
+      },
+      "flagged": false
+    },
+    {
+      "sample": 6,
+      "diameter_nm": 500,
+      "height_um": 2.3,
+      "negative_extremum_magnitude": {
+        "1 mM KCl": 3.896333333333334e-8,
+        "100 mM KCl": 1.227e-7,
+        "1 M KCl": 2.178e-7
+      },
+      "flagged": false
+    },
+    {
+      "sample": 7,
+      "diameter_nm": 480,
+      "height_um": 2.3,
+      "negative_extremum_magnitude": {
+        "1 mM KCl": 9.5685e-8,
+        "100 mM KCl": 2.0350500000000002e-7,
+        "1 M KCl": 2.6863833333333334e-7
+      },
+      "flagged": true
+    },
+    {
+      "sample": 8,
+      "diameter_nm": 450,
+      "height_um": 2.3,
+      "negative_extremum_magnitude": {
+        "1 mM KCl": 5.7068333333333334e-8,
+        "100 mM KCl": 1.8615666666666667e-7,
+        "1 M KCl": 2.415166666666667e-7
+      },
+      "flagged": false
+    },
+    {
+      "sample": 9,
+      "diameter_nm": 530,
+      "height_um": 4.4,
+      "negative_extremum_magnitude": {
+        "1 mM KCl": 9.962e-8,
+        "100 mM KCl": 1.903466666666667e-7,
+        "1 M KCl": 2.6933333333333336e-7
+      },
+      "flagged": true
+    },
+    {
+      "sample": 10,
+      "diameter_nm": 500,
+      "height_um": 4.4,
+      "negative_extremum_magnitude": {
+        "1 mM KCl": 3.501e-8,
+        "100 mM KCl": 1.0586666666666667e-7,
+        "1 M KCl": 1.54695e-7
+      },
+      "flagged": false
+    },
+    {
+      "sample": 11,
+      "diameter_nm": 480,
+      "height_um": 4.4,
+      "negative_extremum_magnitude": {
+        "1 mM KCl": 9.584500000000001e-8,
+        "100 mM KCl": 1.9144999999999998e-7,
+        "1 M KCl": 3.6133333333333334e-7
+      },
+      "flagged": false
+    },
+    {
+      "sample": 12,
+      "diameter_nm": 450,
+      "height_um": 4.4,
+      "negative_extremum_magnitude": {
+        "1 mM KCl": 5.6491666666666665e-8,
+        "100 mM KCl": 2.6268333333333334e-7,
+        "1 M KCl": 3.6566666666666665e-7
+      },
+      "flagged": false
+    }
+  ]
+}

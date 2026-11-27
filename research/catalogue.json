@@ -1852,5 +1852,100 @@
       "Subsequent verified archive inventory resolves byte access only, not experimental curve interpretation. See CHARGE-006 receipt."
     ],
     "access_status": "Public archive preview and record reviewed; local DNS download failed; superseding receipt: GitHub run 46052962538 successfully downloaded v2 and verified MD5, computed SHA256, inspected README and workbook metadata; numerical data not reproduced"
+  },
+  {
+    "id": "CTEG-ALUMINA-BLOCK-2021",
+    "title": "Hydropower generation by transpiration from microporous alumina",
+    "url": "https://www.nature.com/articles/s41598-021-90374-5",
+    "publication_date": "2021-05-26",
+    "access_date": "2026-11-27",
+    "evidence_class": "PUBLISHED_EVIDENCE",
+    "review_depth": "sections_reviewed",
+    "reviewed_sections": [
+      "Abstract; Results and discussion, evaporation-blocking and inversion controls; ionic concentration; experimental methods"
+    ],
+    "supported_claims": [
+      "Untreated 3×3 cm alumina block, ~35% porosity, approximately 0.27 V stabilized voltage; reversal with wetting direction; signal approached zero on sealing; tested NaCl solutions produced lower voltage than DI water."
+    ],
+    "limitations": [
+      "Reported 0.324 µW product of separate open-circuit voltage and short-circuit current is not a simultaneous load measurement. Authors acknowledge electrode environment/stainless clamp reactions as possible contributors. Saline voltage tests not seawater validation; no sustained net field power."
+    ],
+    "access_status": "Indexed public full-text sections and PMC experimental passage reviewed"
+  },
+  {
+    "id": "CTEG-ALUMINA-TLC-2022",
+    "title": "All-Weather-Compatible Hydrovoltaic Cells Based on Al2O3 TLC Plates",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8792917/",
+    "publication_date": "2022-01-12",
+    "access_date": "2026-11-27",
+    "evidence_class": "PUBLISHED_EVIDENCE",
+    "review_depth": "sections_reviewed",
+    "reviewed_sections": [
+      "Abstract; fabrication and measurement methods; Results Fig.3, 4, 6, 7; conclusions"
+    ],
+    "supported_claims": [
+      "α-alumina-coated 8 cm² effective surface, tested 10–90% RH and 0–45°C range; measured load-sweep maximum 40 nW at 100 kΩ; graphite voltage control and seven-day OCP trace reported."
+    ],
+    "limitations": [
+      "MilliQ working water, copper tape baseline; graphite voltage comparison is not complete loaded current or chemical inventory closure. Humidity/temperature ranges do not establish 40 nW at every condition. Article's volumetric density not interchangeable with full footprint."
+    ],
+    "access_status": "Public article sections reviewed"
+  },
+  {
+    "id": "CTEG-ALUMINA-INTERFACE-2026",
+    "title": "pH-Driven Restructuring of Hydration Layers and Cation Adsorption at the Alumina–Water Interface",
+    "url": "https://pubs.acs.org/doi/full/10.1021/jacs.5c21453",
+    "publication_date": "2026 (date not independently confirmed)",
+    "access_date": "2026-11-27",
+    "evidence_class": "PUBLISHED_EVIDENCE",
+    "review_depth": "sections_reviewed",
+    "reviewed_sections": [
+      "Indexed discussion of point of zero net proton charge, isoelectric point and shear plane"
+    ],
+    "supported_claims": [
+      "Reported distinction between surface proton charge and zeta potential; surface structure, adsorbed ions and measurement method influence apparent sign."
+    ],
+    "limitations": [
+      "Single interface/electrolyte results not transferable as fixed charge values for porous seawater ceramics; full paper not reviewed."
+    ],
+    "access_status": "Indexed public passage reviewed"
+  },
+  {
+    "id": "CTEG-IONIC-DIODE-2026",
+    "title": "Heterojunction Synergized Nanofluidic Ionic Diode for High-Performance Hydrovoltaic Electricity Generation",
+    "url": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/adma.202518706",
+    "publication_date": "2025-12-30 online",
+    "access_date": "2026-11-27",
+    "evidence_class": "PUBLISHED_EVIDENCE",
+    "review_depth": "sections_reviewed",
+    "reviewed_sections": [
+      "Abstract"
+    ],
+    "supported_claims": [
+      "Authors propose a junction between oppositely charged nanowire/oxide and CNT pore regions; report peak 45.8 µW/cm²."
+    ],
+    "limitations": [
+      "Advanced silicon fabrication and ALD; conditions, area, loaded duration, electrode inventory and energy closure unqualified. Not evidence that cheaper opposing-charge mineral regions will work. Establishes relevant prior art, no novelty claim."
+    ],
+    "access_status": "Public abstract reviewed"
+  },
+  {
+    "id": "CTEG-WOOD-SELECTIVE-2026",
+    "title": "Interfacial Regulation Enables Spatially Selective Evaporation for High-Performance Wood-Based Hydrovoltaic Systems",
+    "url": "https://pubs.acs.org/doi/10.1021/acssuschemeng.6c01280",
+    "publication_date": "2026 (date not independently confirmed)",
+    "access_date": "2026-11-27",
+    "evidence_class": "PUBLISHED_EVIDENCE",
+    "review_depth": "sections_reviewed",
+    "reviewed_sections": [
+      "Abstract"
+    ],
+    "supported_claims": [
+      "Directional wood channels with spatially restricted evaporation and carbon conduction; authors report 0.9 V open circuit and 10 µA short circuit."
+    ],
+    "limitations": [
+      "No simultaneously delivered power inferred. Chemical preparation, marine durability and complete charge ledger unqualified. Selective evaporation and layered structures have prior art."
+    ],
+    "access_status": "Public abstract reviewed"
   }
 ]
