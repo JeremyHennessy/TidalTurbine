@@ -1,3 +1,7 @@
+## 2026-11-27 — IV-007 schema receipt and signed-replay candidate
+
+Checked research parent 8dd5b7a60be4aa5dc9cfc6c6a4b35d78be5bbed0. Hosted schema run 46053499988 read 16 workbooks; geometry and concentration headers inspected; Figure 6B row at .001 M reports .0823805 W/m²; 0.1 M headline not reproduced. New signed IV replay candidate, six isolated tests passed; exact hosted results pending. Report docs/HALIFAX_CVG_IV_REPRODUCTION_20261127.md. Next verify signed replay, all Figure 6B rows, current convention and area, then physical/energy boundary. No main/UI or physical changes.
+
 ## 2026-11-27 — IV-007 pinned benchmark schema gate
 
 Checked main 72eed58ff22a8345c54be458238352b59ed2ca42, parent 914dd8376616be3462f6ee5ca42abf13d047a985; PR8 preserved. Report docs/HALIFAX_CVG_IV_REPRODUCTION_20261127.md. Prior exact-head Python jobs passed, inherited browser setup failure. Local three isolated schema tests passed. Bounded source workbook audit on branch only; exact data bytes previously verified, local download unavailable; new remote audit pending. No normalization or numerical curve reproduction yet. Next: inspect headers/sample description; reconstruct paired measured V/I and peak by source units/run; qualify charge closure and local climate. No production, physical or outreach changes.
