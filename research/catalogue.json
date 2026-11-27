@@ -1749,9 +1749,10 @@
       "Authors identify figure data for main Figures 1–6 and supporting information, per-folder README; Data.zip 6.5 MB, publisher MD5 9583e304919777fb13ad2dac6a8540a3, CC BY 4.0."
     ],
     "limitations": [
-      "Dataset bytes not acquired; publisher checksum not independently verified; figure data not assumed raw logs; no reproduction."
+      "Dataset bytes not acquired; publisher checksum not independently verified; figure data not assumed raw logs; no reproduction.",
+      "Subsequent verified archive inventory resolves byte access only, not experimental curve interpretation. See CHARGE-006 receipt."
     ],
-    "access_status": "Public landing page reviewed; local curl failed DNS resolution"
+    "access_status": "Public landing page reviewed; local curl failed DNS resolution; superseding receipt: GitHub run 46052962538 successfully downloaded v2 and verified MD5, computed SHA256, inspected README and workbook metadata; numerical data not reproduced"
   },
   {
     "id": "CTEG-HEAT-LIGHT-DATA-V1",
@@ -1819,13 +1820,16 @@
     "evidence_class": "PUBLISHED_EVIDENCE",
     "review_depth": "sections_reviewed",
     "reviewed_sections": [
-      "Abstract; indexed Fig.3 section on environmental factors, temperature and electrode controls"
+      "Abstract; indexed Fig.3 section on environmental factors, temperature and electrode controls",
+      "Indexed Fig.1 and Fig.4 design/load-sweep/array passages"
     ],
     "supported_claims": [
-      "Authors report a closed water inventory with a wicking bilayer, voltage near 160 mV across 10–50 C and short-circuit current 146–411 nA; Au/Pt/carbon comparison; nearly-zero eventual open-circuit voltage during near-constant 0 C ice bath."
+      "Authors report a closed water inventory with a wicking bilayer, voltage near 160 mV across 10–50 C and short-circuit current 146–411 nA; Au/Pt/carbon comparison; nearly-zero eventual open-circuit voltage during near-constant 0 C ice bath.",
+      "Reported maximum load power 8.24 nW at 0.7 MΩ; 150 h voltage trace with short-circuit current measured afterward."
     ],
     "limitations": [
-      "Separate voltage/current observations, no established matched-load continuous net energy in Halifax, constant-temperature control at 0 C also changes kinetics; external thermal fluctuations or heat gradients are required; mechanism and complete energy/charge ledger unqualified."
+      "Separate voltage/current observations, no established matched-load continuous net energy in Halifax, constant-temperature control at 0 C also changes kinetics; external thermal fluctuations or heat gradients are required; mechanism and complete energy/charge ledger unqualified.",
+      "Load sweep peak is not continuous maximum-load operation; capacitor-assisted array demonstration does not establish constant service power."
     ],
     "access_status": "Indexed public article sections; direct publisher open blocked"
   },
@@ -1844,8 +1848,9 @@
       "Public preview lists 5 main figure workbooks (2–6), 10 sample-specific IV workbooks S1/S4–S12, EIS, concentration and pH sources and MATLAB files; source licence CC BY 4.0 in parent record."
     ],
     "limitations": [
-      "Listing is not an inspected workbook, numeric result, checksum verification or independent reproduction; authors' code will not be executed."
+      "Listing is not an inspected workbook, numeric result, checksum verification or independent reproduction; authors' code will not be executed.",
+      "Subsequent verified archive inventory resolves byte access only, not experimental curve interpretation. See CHARGE-006 receipt."
     ],
-    "access_status": "Public archive preview and record reviewed; local DNS download failed"
+    "access_status": "Public archive preview and record reviewed; local DNS download failed; superseding receipt: GitHub run 46052962538 successfully downloaded v2 and verified MD5, computed SHA256, inspected README and workbook metadata; numerical data not reproduced"
   }
 ]
