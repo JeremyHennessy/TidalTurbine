@@ -2252,5 +2252,64 @@
     "access_date": "2026-11-27",
     "evidence_class": "PUBLISHED_EVIDENCE",
     "review_depth": "sections_reviewed"
+  },
+  {
+    "id": "CTEG-SHEARWATER-HOURLY-2025",
+    "title": "ECCC historical hourly climate observations and Shearwater RCS station selection",
+    "url": "https://www.canada.ca/en/environment-climate-change/services/climate-change/canadian-centre-climate-services/display-download/technical-documentation-hourly-data.html",
+    "publication_date": "Technical documentation; 2025 study window",
+    "reviewed_sections": [
+      "Overview, main characteristics and temporal coverage",
+      "ECCC Shearwater composite station metadata, climate ID 8205092",
+      "ECCC historical climate FAQ, hourly CSV retrieval"
+    ],
+    "supported_claims": [
+      "Hourly temperature, dew point, RH and wind are available in national archive; Shearwater RCS identified by climate ID 8205092, near 44.636N, -63.515W, land site elevation 45.3m."
+    ],
+    "limitations": [
+      "Station 47187 is a candidate internal ID from secondary station directory and must be confirmed against downloaded station fields. Land weather is not marine humidity. Source quality flags retained in screening; no downloaded records at candidate."
+    ],
+    "access_status": "Official technical documentation and station metadata reviewed; local CSV request failed DNS",
+    "access_date": "2026-11-27",
+    "evidence_class": "PUBLISHED_EVIDENCE",
+    "review_depth": "sections_reviewed"
+  },
+  {
+    "id": "CTEG-HERRING-2025-SOURCE",
+    "title": "SmartAtlantic Herring Cove native table access and explicit station metadata",
+    "url": "https://www.smartatlantic.ca/erddap/info/SMA_halifax/index.html",
+    "publication_date": "Dynamic source metadata; 2026-09-04 stated end",
+    "reviewed_sections": [
+      "Variable metadata for precise GPS, air and sea temperatures, wind; station description and CC BY 4.0"
+    ],
+    "supported_claims": [
+      "Marine table contains explicit temperature, wind and position columns; station nominal 44.5559N, -63.5444667W, sea temperature at -1m. Humidity described in instrument capabilities but no corresponding published table column located."
+    ],
+    "limitations": [
+      "Position and temperature extremes require screening; source maintenance/QC history unknown. Different station from Shearwater; cross-station UTC joins are proxies only. Earlier CIOOS response schema rejected."
+    ],
+    "access_status": "Provider metadata and files listing inspected; 2025 provider-table request planned, not yet received",
+    "access_date": "2026-11-27",
+    "evidence_class": "PUBLISHED_EVIDENCE",
+    "review_depth": "sections_reviewed"
+  },
+  {
+    "id": "CTEG-FAO-VAPOUR-PRESSURE",
+    "title": "FAO Irrigation and Drainage Paper 56, Chapter 3 meteorological data",
+    "url": "https://www.fao.org/4/X0490E/x0490e07.htm",
+    "publication_date": "1998",
+    "reviewed_sections": [
+      "Saturation vapour pressure Eq.11 and actual vapour pressure from relative humidity"
+    ],
+    "supported_claims": [
+      "Saturation pressure formula e_s=0.6108 exp(17.27 T/(T+237.3)) kPa, actual vapour pressure obtained from relative humidity and air temperature."
+    ],
+    "limitations": [
+      "Empirical meteorological formula only; not a validation of proposed leaf heat-transfer coefficients, evaporation geometry or coastal electrical yield."
+    ],
+    "access_status": "Public FAO HTML reviewed",
+    "access_date": "2026-11-27",
+    "evidence_class": "PUBLISHED_EVIDENCE",
+    "review_depth": "sections_reviewed"
   }
 ]
