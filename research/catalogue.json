@@ -1638,5 +1638,138 @@
       "Perspective rather than independent device validation; proposed Air-gen explanations not proof of renewable output."
     ],
     "access_status": "Public PMC article text reviewed"
+  },
+  {
+    "id": "CTEG-EK-THERMO-2006",
+    "title": "Thermodynamic analysis of electrokinetic energy conversion",
+    "url": "https://doi.org/10.1016/j.jpowsour.2005.05.057",
+    "publication_date": "2006 (journal volume 156)",
+    "access_date": "2026-11-27",
+    "evidence_class": "PUBLISHED_EVIDENCE",
+    "review_depth": "sections_reviewed",
+    "reviewed_sections": [
+      "Indexed thermodynamic analysis section and Onsager transport equations"
+    ],
+    "supported_claims": [
+      "Reciprocal linear pressure/current transport provides a framework to separate power and efficiency objectives."
+    ],
+    "limitations": [
+      "Direct full text not inspected; assumptions of linear response, hydraulic energy supply, and electrical coupling do not establish external charge closure."
+    ],
+    "access_status": "Publisher indexed section excerpt"
+  },
+  {
+    "id": "CTEG-EK-REVIEW-2022",
+    "title": "Evaporation-driven electrokinetic energy conversion: Critical review, parametric analysis and perspectives",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35640318/",
+    "publication_date": "2022-07 (online 2022-05-25)",
+    "access_date": "2026-11-27",
+    "evidence_class": "PUBLISHED_EVIDENCE",
+    "review_depth": "sections_reviewed",
+    "reviewed_sections": [
+      "Abstract; separately indexed publisher discussion of pore conductivity, zeta potential and conversion figure of merit"
+    ],
+    "supported_claims": [
+      "Review compares pore arrays, reduced converter area and side-evaporation; model/experiment discrepancies include ionic-to-electronic current conversion; conductivity and surface charge affect performance nonmonotonically."
+    ],
+    "limitations": [
+      "No novelty claim for reduced-area geometry; only indexed passages inspected; not a validated CVG device model."
+    ],
+    "access_status": "Public abstract and publisher indexed excerpts; direct publisher open 403"
+  },
+  {
+    "id": "CTEG-WATER-REVIEW-2026",
+    "title": "Small-scale water energy harvesting for sustainably-powered distributed electronics",
+    "url": "https://www.nature.com/articles/s43246-026-01137-6",
+    "publication_date": "2026",
+    "access_date": "2026-11-27",
+    "evidence_class": "PUBLISHED_EVIDENCE",
+    "review_depth": "sections_reviewed",
+    "reviewed_sections": [
+      "Phase-change-induced capillary flow and ion concentration gradient sections (indexed)"
+    ],
+    "supported_claims": [
+      "Thin-EDL streaming potential relation and Laplace capillary pressure; distinguishes capillary-flow and sorption-mediated conversion."
+    ],
+    "limitations": [
+      "Review not a marine output benchmark; thin-EDL relation excludes strong overlap and other effects."
+    ],
+    "access_status": "Indexed public article passage"
+  },
+  {
+    "id": "CTEG-SALINITY-2024",
+    "title": "Salinity-dependent interfacial phenomena toward hydrovoltaic device optimization",
+    "url": "https://www.sciencedirect.com/science/article/pii/S2666998624000590",
+    "publication_date": "2024-05-17 (issue)",
+    "access_date": "2026-11-27",
+    "evidence_class": "PUBLISHED_EVIDENCE",
+    "review_depth": "sections_reviewed",
+    "reviewed_sections": [
+      "Highlights and bigger-picture summary"
+    ],
+    "supported_claims": [
+      "Ordered nanopillar experiments reported 8 µW/cm² at 0.1 M, ion adsorption, charge inversion and geometry-dependent behavior at different concentrations."
+    ],
+    "limitations": [
+      "0.1 M is not ordinary seawater; detailed load protocol, area denominator and electrode charge closure not independently inspected; fixed-zeta classical model cannot cover all reported effects."
+    ],
+    "access_status": "Indexed public summary; direct publisher open 403"
+  },
+  {
+    "id": "CTEG-HEAT-LIGHT-2026",
+    "title": "Enhancing hydrovoltaic power generation through coupled heat and light-driven surface charge dynamics",
+    "url": "https://www.nature.com/articles/s41467-025-68261-8",
+    "publication_date": "2026-01-09",
+    "access_date": "2026-11-27",
+    "evidence_class": "PUBLISHED_EVIDENCE",
+    "review_depth": "sections_reviewed",
+    "reviewed_sections": [
+      "Indexed abstract, experimental platform, results and material preparation passages"
+    ],
+    "supported_claims": [
+      "Nanopillar and evaporating interface separated by ion-conducting layer; reported 0.25 W/m² under optimized heat/light conditions and 0.1 M electrolyte; includes temperature/photo effects and Ag/AgCl preparation."
+    ],
+    "limitations": [
+      "Combined external energy input; not passive dark evaporation power, seawater operation or sustained full-footprint output; charge closure and electrode inventory still require review."
+    ],
+    "access_status": "Indexed full-article excerpts; direct Nature access redirected and PMC challenge"
+  },
+  {
+    "id": "CTEG-SALINITY-DATA-V2",
+    "title": "Dataset for the manuscript: Salinity dependent interfacial phenomena towards Hydrovoltaic device optimization",
+    "url": "https://zenodo.org/records/15389866",
+    "publication_date": "2024 (record label; version created 2025-05-12)",
+    "access_date": "2026-11-27",
+    "evidence_class": "PUBLISHED_EVIDENCE",
+    "review_depth": "landing_page_review",
+    "reviewed_sections": [
+      "Record v2 description, files, licence and version metadata"
+    ],
+    "supported_claims": [
+      "Authors identify figure data for main Figures 1–6 and supporting information, per-folder README; Data.zip 6.5 MB, publisher MD5 9583e304919777fb13ad2dac6a8540a3, CC BY 4.0."
+    ],
+    "limitations": [
+      "Dataset bytes not acquired; publisher checksum not independently verified; figure data not assumed raw logs; no reproduction."
+    ],
+    "access_status": "Public landing page reviewed; local curl failed DNS resolution"
+  },
+  {
+    "id": "CTEG-HEAT-LIGHT-DATA-V1",
+    "title": "Dataset for the manuscript: Enhancing Hydrovoltaic Power Generation through Coupled Heat and Light-Driven Surface Charge Dynamics",
+    "url": "https://zenodo.org/records/14803626",
+    "publication_date": "2025-12-17",
+    "access_date": "2026-11-27",
+    "evidence_class": "PUBLISHED_EVIDENCE",
+    "review_depth": "landing_page_review",
+    "reviewed_sections": [
+      "Record v1 description and files"
+    ],
+    "supported_claims": [
+      "Record lists numerical data for main Figures 2,3,4,6 and supporting figures; Source_data.zip 8.2 MB, publisher MD5 8fff09ff710d372b0e3cbed88e45e203."
+    ],
+    "limitations": [
+      "Archive not downloaded or inspected; licence not exposed in reviewed text, verify before reuse; not a reproduced benchmark."
+    ],
+    "access_status": "Public landing page reviewed"
   }
 ]
