@@ -1258,5 +1258,100 @@
       "Selected passage only; different temperature regime and area definition; not Halifax yield, lifetime or comparative installation cost."
     ],
     "access_status": "Public article excerpt"
+  },
+  {
+    "id": "CTEG-ARCHIVE-2014",
+    "title": "ocedata archived NDBC 44258 observations and creation script",
+    "url": "https://github.com/dankelley/ocedata/blob/31e20939de35503f7cb38ad33826fff1d6925d1d/create_data/buoy/44258.txt",
+    "publication_date": "2014-04-18 archived download",
+    "access_date": "2026-11-27",
+    "evidence_class": "PUBLISHED_EVIDENCE",
+    "review_depth": "sections_reviewed",
+    "reviewed_sections": [
+      "Original text header and 1078 data rows, separate creation script and package DESCRIPTION"
+    ],
+    "supported_claims": [
+      "1064 usable paired hourly temperatures over 1103 possible hours under engineering range screen"
+    ],
+    "limitations": [
+      "No independent original provider QC, no full year; no humidity observations; distinct from Herring Cove"
+    ],
+    "access_status": "Public GitHub UTF-8 archive fetched; source Git blob pinned; original bytes local replay pending"
+  },
+  {
+    "id": "CTEG-EVAP-2025",
+    "title": "Evapolectrics: Direct Harvesting of Electricity from Evaporation Using Thermoelectrics",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12291591/",
+    "publication_date": "2025-07-11",
+    "access_date": "2026-11-27",
+    "evidence_class": "PUBLISHED_EVIDENCE",
+    "review_depth": "sections_reviewed",
+    "reviewed_sections": [
+      "Abstract and Fig. 3 electrical output discussion"
+    ],
+    "supported_claims": [
+      "Reported 4.2 W/m² peak and 2.72 mW average in controlled matched-load experiment"
+    ],
+    "limitations": [
+      "Abstract and body duration differ (30 versus 40 min); periodic water feed and controlled airflow; not whole-installation or Halifax performance"
+    ],
+    "access_status": "Public article text sections inspected"
+  },
+  {
+    "id": "CTEG-THERMOCELL-2025",
+    "title": "Bioinspired double-layer thermogalvanic cells with engineered ionic gradients",
+    "url": "https://www.sciencedirect.com/science/article/pii/S2211285525005488",
+    "publication_date": "2025",
+    "access_date": "2026-11-27",
+    "evidence_class": "PUBLISHED_EVIDENCE",
+    "review_depth": "sections_reviewed",
+    "reviewed_sections": [
+      "Abstract"
+    ],
+    "supported_claims": [
+      "Normalized reported power 1.73 mW/(m² K²) at 10 K; 220 mV open circuit"
+    ],
+    "limitations": [
+      "Peak/area basis and energy required to restore ionic gradients not independently qualified; not local steady output"
+    ],
+    "access_status": "Public abstract inspected"
+  },
+  {
+    "id": "CTEG-GEL-2026",
+    "title": "Synergistic dual anion regulation unlocks giant thermopower and power density in hydrogel",
+    "url": "https://www.nature.com/articles/s41467-026-71285-3",
+    "publication_date": "2026",
+    "access_date": "2026-11-27",
+    "evidence_class": "PUBLISHED_EVIDENCE",
+    "review_depth": "sections_reviewed",
+    "reviewed_sections": [
+      "Retrieved Fig.3 discharge and cycling passage"
+    ],
+    "supported_claims": [
+      "912.6 J/m² over one-hour discharge and 54.5% energy density retention over seven daily cycles"
+    ],
+    "limitations": [
+      "Discharge energy not net cycle energy; no local cold or durability verification; full article open blocked"
+    ],
+    "access_status": "Indexed public article passage inspected"
+  },
+  {
+    "id": "CTEG-MAG-REVIEW",
+    "title": "Tuning the Magnetocaloric Properties of the La(Fe,Si)13 Compounds by Chemical Substitution and Light Element Insertion",
+    "url": "https://www.mdpi.com/2312-7481/7/1/13/xml",
+    "publication_date": "2021",
+    "access_date": "2026-11-27",
+    "evidence_class": "PUBLISHED_EVIDENCE",
+    "review_depth": "sections_reviewed",
+    "reviewed_sections": [
+      "Section 7, combined substitution and insertion"
+    ],
+    "supported_claims": [
+      "Review reports tunable transition temperatures 260–350 K for a Mn-substituted hydride series"
+    ],
+    "limitations": [
+      "Magnetocaloric refrigeration material evidence, not demonstrated net marine generator output, procurement or corrosion performance"
+    ],
+    "access_status": "Indexed review passage inspected"
   }
 ]
