@@ -1505,5 +1505,138 @@
       "No CSV retrieved via web; no annual coverage or provider QC established."
     ],
     "access_status": "Public metadata reviewed; CSV request inaccessible"
+  },
+  {
+    "id": "CTEG-CELLULOSE-BILAYER-2022",
+    "title": "Self-sustained electricity generator driven by the compatible integration of ambient moisture adsorption and evaporation",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9233698/",
+    "publication_date": "2022-06-25",
+    "access_date": "2026-11-27",
+    "evidence_class": "PUBLISHED_EVIDENCE",
+    "review_depth": "sections_reviewed",
+    "reviewed_sections": [
+      "Abstract; Results Fig.1 electrical characterization and electrode controls; Fig.2 moisture behavior; Discussion"
+    ],
+    "supported_claims": [
+      "Cellulon bilayer with LiCl and carbon black; reported maximum 0.7 µW/cm², separate open-circuit voltage and short-circuit current traces for ten days; similar output with two gold instead of carbon tape electrodes; range -5–35°C and 20–80% RH reported."
+    ],
+    "limitations": [
+      "Ten-day signals are not ten-day loaded maximum-power operation; cited supplementary plots not directly inspected; LiCl inventory/reset and charge closure unresolved; no marine yield or indefinite sustainability."
+    ],
+    "access_status": "Indexed public PMC article sections; publisher direct open blocked"
+  },
+  {
+    "id": "CTEG-BIOFILM-2022",
+    "title": "Microbial biofilms for electricity generation from water evaporation and power to wearables",
+    "url": "https://www.nature.com/articles/s41467-022-32105-6",
+    "publication_date": "2022-07-28",
+    "access_date": "2026-11-27",
+    "evidence_class": "PUBLISHED_EVIDENCE",
+    "review_depth": "sections_reviewed",
+    "reviewed_sections": [
+      "Abstract; Results basic device, Fig.1; scalable integration, Fig.2; wearable section, Fig.3; electrical measurements"
+    ],
+    "supported_claims": [
+      "Nonliving biofilm sheets ~40 µm; reported active-region power estimate ~1 µW/cm² calculated as Voc*Isc/4; ~1.5 µA short-circuit output over 30 days; matched gold/carbon electrode comparison; >50% electric output retention in salt solutions/seawater near 0.5 M."
+    ],
+    "limitations": [
+      "Estimate not sustained measured maximum-load power; long duration test distinct from seawater comparison; no field yield, fabrication cost or freeze durability; research uses a modified organism upstream; only contained nonliving commercially sourced material is contemplated here."
+    ],
+    "access_status": "Public indexed article sections reviewed"
+  },
+  {
+    "id": "CTEG-MHD-CELLULOSE-2025",
+    "title": "Atmospheric-moisture-driven evaporative cooling and concurrent hydrovoltaic energy harvesting in photovoltaic panels",
+    "url": "https://pubs.rsc.org/en/content/articlehtml/2026/ee/d5ee05530j",
+    "publication_date": "2025-12-02 online; 2026 volume",
+    "access_date": "2026-11-27",
+    "evidence_class": "PUBLISHED_EVIDENCE",
+    "review_depth": "sections_reviewed",
+    "reviewed_sections": [
+      "Abstract; Fig.3 electrical characterization and voltage longevity; device mechanism; preparation and electrode/electrical measurement passages"
+    ],
+    "supported_claims": [
+      "Reported ~0.7 V and 20 mW/m²; 30-day trace described as voltage at 19–20°C, 40–70% RH; gold-coated metal and graphite contacts; cellulose includes proton donors and redox additives."
+    ],
+    "limitations": [
+      "30-day load-energy trace not established; authors attribute operation partly to thermogalvanic reactions; chemical inventory, dissimilar electrode controls and reset require qualification; PV heat-assisted results distinct; no replication or coastal release."
+    ],
+    "access_status": "Public indexed HTML excerpts; direct open HTTP403"
+  },
+  {
+    "id": "CTEG-CARBON-2017",
+    "title": "Water-evaporation-induced electricity with nanostructured carbon materials",
+    "url": "https://www.nature.com/articles/nnano.2016.300",
+    "publication_date": "2017-01-30",
+    "access_date": "2026-11-27",
+    "evidence_class": "PUBLISHED_EVIDENCE",
+    "review_depth": "sections_reviewed",
+    "reviewed_sections": [
+      "Abstract; figure captions"
+    ],
+    "supported_claims": [
+      "Centimetre-scale carbon-black sheets reported sustained voltage up to 1 V in evaporating water; proposed water-solid and flow mechanism."
+    ],
+    "limitations": [
+      "Abstract does not establish sustained matched-load power or marine operation; do not infer output by multiplying separate voltage and current."
+    ],
+    "access_status": "Public abstract and figure titles reviewed"
+  },
+  {
+    "id": "CTEG-ELECTRODE-2023",
+    "title": "Role of electrodes in study of hydrovoltaic effects",
+    "url": "https://www.sciopen.com/article/10.1007/s12274-023-5881-x",
+    "publication_date": "2023 (online)",
+    "access_date": "2026-11-27",
+    "evidence_class": "PUBLISHED_EVIDENCE",
+    "review_depth": "sections_reviewed",
+    "reviewed_sections": [
+      "Abstract and graphical abstract caption"
+    ],
+    "supported_claims": [
+      "Comparative electrode experiments identify active metal reactions as a significant confound and recommend Au/Pt for intrinsic-mechanism tests."
+    ],
+    "limitations": [
+      "Results pertain to tested electrode configurations; nominal inertness is not sufficient proof of charge closure; full paper not inspected."
+    ],
+    "access_status": "Public abstract reviewed"
+  },
+  {
+    "id": "CTEG-LEAF-2025",
+    "title": "Leaves for high power density hydrovoltaic generators",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12146524/",
+    "publication_date": "2025-05-08",
+    "access_date": "2026-11-27",
+    "evidence_class": "PUBLISHED_EVIDENCE",
+    "review_depth": "sections_reviewed",
+    "reviewed_sections": [
+      "Summary; Results design and operation; mechanism of operation; methods"
+    ],
+    "supported_claims": [
+      "Reported peak 390 µW/cm²; aluminum/carbon electrode configuration; EDS aluminum deposits and authors describe electrode oxidation contributing electrons."
+    ],
+    "limitations": [
+      "Hybrid chemical contribution not quantified; cannot rank as exclusively renewable evaporation output; no claim all output is chemical; paper includes longer submerged operation."
+    ],
+    "access_status": "Public indexed PMC passages; direct find gated by browser challenge"
+  },
+  {
+    "id": "CTEG-SUSTAINABILITY-2025",
+    "title": "Calling for sustainable mechanisms in moisture-based hydrovoltaic devices",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12512126/",
+    "publication_date": "2025-08-04",
+    "access_date": "2026-11-27",
+    "evidence_class": "PUBLISHED_EVIDENCE",
+    "review_depth": "sections_reviewed",
+    "reviewed_sections": [
+      "Full argument on sustained gradients and sustainable charge transfer; Fig.1 discussion"
+    ],
+    "supported_claims": [
+      "Perspective separates gradient formation from closing an electrical current loop; argues integrated charge or energy must be compared with material-stored resources; mechanism remains unresolved."
+    ],
+    "limitations": [
+      "Perspective rather than independent device validation; proposed Air-gen explanations not proof of renewable output."
+    ],
+    "access_status": "Public PMC article text reviewed"
   }
 ]
